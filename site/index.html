@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shreevarsshan Class 9 Teaching Guide</title>
+<meta name="description" content="40-minute CBSE Class 9 lesson guides in classroom Tamil and English: what to say, what to write on the board, think questions and MCQs.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Tamil:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>:root{color-scheme:light}html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Layout: one teaching column; sticky bar = lesson picker, language, 40-minute clock; each step = what to speak, what to do, board */
+:root{
+  --bg:#F3F6F5; --surface:#FFFFFF; --ink:#13201C; --muted:#56655F; --line:#D5DEDA;
+  --accent:#1F6F5C; --accent-soft:#E1EFEA; --ask:#B07800; --ask-soft:#FBF1DA; --warn:#B3412E; --warn-soft:#F8E4DF;
+  --display:"Young Serif",Georgia,serif;
+  --body:"Noto Sans Tamil","Atkinson Hyperlegible",system-ui,sans-serif;
+  --en:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F1614; --surface:#17211E; --ink:#E6EEEB; --muted:#9AABA4; --line:#2A3833;
+  --accent:#5CC2A6; --accent-soft:#183A31; --ask:#E9B949; --ask-soft:#3A2F14; --warn:#EE8A77; --warn-soft:#3D1F19; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1614; --surface:#17211E; --ink:#E6EEEB; --muted:#9AABA4; --line:#2A3833;
+  --accent:#5CC2A6; --accent-soft:#183A31; --ask:#E9B949; --ask-soft:#3A2F14; --warn:#EE8A77; --warn-soft:#3D1F19; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 64px;display:flex;flex-direction:column;gap:28px}
+[data-l="en"]{font-family:var(--en);line-height:1.6}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.25}
+h2[data-l="ta"],h3 .ta{font-family:var(--body);font-weight:700}
+h1{font-size:clamp(30px,6vw,46px)}
+h2{font-size:clamp(22px,4vw,29px)}
+h3{font-size:20px}
+.eyebrow{font-family:var(--en);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+header.top{display:flex;flex-direction:column;gap:12px}
+header.top p{margin:0;color:var(--muted);max-width:64ch}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.w{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:0;display:flex;flex-direction:column}
+.w b{font-family:var(--en);font-size:15px}
+.w span{font-size:15px;color:var(--muted)}
+.w code{font-family:var(--mono);font-size:14px;color:var(--accent)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.seg{display:flex;flex-wrap:wrap;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{font:inherit;font-size:14px;line-height:1.4;border:0;background:transparent;color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.seg button:focus-visible,.clock button:focus-visible,summary:focus-visible{outline:2px solid var(--ask);outline-offset:2px}
+.clock{display:flex;align-items:center;gap:8px}
+.clock output{font-family:var(--mono);font-size:20px;font-variant-numeric:tabular-nums;min-width:5.2ch;text-align:right}
+.clock button{font-family:var(--en);font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer}
+.progress{height:4px;background:var(--line);border-radius:2px;overflow:hidden;flex-basis:100%}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .5s linear}
+.lessonhead{display:flex;flex-direction:column;gap:12px}
+.promise{background:var(--accent-soft);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.promise .eyebrow{color:var(--accent)}
+.promise p{margin:0;font-size:19px}
+.kit{margin:0;padding-left:20px;color:var(--muted)}
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:76px 1fr;gap:16px;padding-block:18px;border-top:1px solid var(--line)}
+.step.now{background:linear-gradient(90deg,var(--accent-soft),transparent 70%);border-radius:8px}
+.time{font-family:var(--mono);font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}
+.time strong{display:block;font-size:20px;color:var(--accent)}
+.body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.tag{font-family:var(--en);display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.say{border-left:3px solid var(--accent);padding-left:12px;display:flex;flex-direction:column;gap:2px}
+.say p{margin:0}
+.say p[data-l="ta"]{font-size:18px}
+.lab{font-family:var(--en);font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.do{margin:0;color:var(--muted)}
+.do b{color:var(--ink);font-family:var(--en)}
+.askbox{background:var(--ask-soft);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.askbox .lab{color:var(--ask)}
+.askbox p{margin:0}
+.nearmiss{background:var(--warn-soft);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.nearmiss .lab{color:var(--warn)}
+.nearmiss p{margin:0}
+.board{font-family:var(--mono);font-size:14.5px;line-height:1.55;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:pre;margin:0}
+section.qa{display:flex;flex-direction:column;gap:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0}
+.how{color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:16px;font-family:var(--en)}
+.how ul{margin:6px 0 0;padding-left:20px}
+.mcq{display:flex;flex-direction:column;gap:12px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.qt{margin:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px}
+.opts button{font:inherit;font-size:15px;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;border-radius:8px;cursor:pointer}
+.opts button:focus-visible{outline:2px solid var(--ask);outline-offset:2px}
+.opts button.ok{background:var(--accent-soft);border-color:var(--accent);font-weight:700}
+.opts button.bad{background:var(--warn-soft);border-color:var(--warn)}
+.why{border-left:3px solid var(--accent);padding-left:10px}
+.why p{margin:0}
+.hide-en [data-l="en"],.hide-ta [data-l="ta"]{display:none}
+@media (max-width:520px){.step{grid-template-columns:1fr;gap:6px}.time strong{display:inline;margin-right:8px}}
+@media (prefers-reduced-motion:reduce){.progress i{transition:none}}
+.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pick select{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);max-width:100%}
+.pick label{font-family:var(--en);font-size:13px;color:var(--muted);font-weight:700}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:20px}</style>
+</head>
+<body>
+<div class="wrap" id="app">
+  <header class="top">
+    <div class="pick">
+      <label for="subj">Subject</label><select id="subj"></select>
+      <label for="chap">Chapter</label><select id="chap"></select>
+    </div>
+    <span class="eyebrow" id="eb">CBSE Class 9</span>
+    <h1 data-l="ta" id="h1ta"></h1><h1 data-l="en" id="h1en"></h1>
+    <p data-l="ta">ஒரு பாடத்தைத் தேர்ந்தெடுங்கள். ஒவ்வொரு படியிலும்: பேச வேண்டியது (தமிழ் + English), board-ல் எழுத வேண்டியது, மாணவர்கள் யோசிக்க ஒரு கேள்வி. பொருட்கள் தேவையில்லை: chalk, board மட்டும்.</p>
+    <p data-l="en">Pick a lesson. Every step gives the exact words to speak (Tamil with English maths words), what to write on the board, and a question for students to think about. Only chalk and board needed.</p>
+    <div class="words" id="words" aria-label="Words for this chapter"></div>
+  </header>
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Lesson" id="lessons"></div>
+    <div class="seg" role="group" aria-label="Language" id="langs">
+      <button data-v="ta" aria-pressed="true">தமிழ் + English</button>
+      <button data-v="both" aria-pressed="false">+ English notes</button>
+      <button data-v="en" aria-pressed="false">English only</button>
+    </div>
+    <div class="clock"><output id="clk" aria-live="off">40:00</output><button id="go">Start class</button><button id="rs">Reset</button></div>
+    <div class="progress" aria-hidden="true"><i id="pg"></i></div>
+  </div>
+  <main id="lesson" class="lessonhead"></main>
+  <section class="how">
+    <h3>How each class is built</h3>
+    <ul>
+      <li><b>Promise first.</b> In the first minute, tell them what they will be able to do by the bell.</li>
+      <li><b>Pictures from his street, drawn on the board.</b> Sundal cone, pambaram, laddu, coconut shell, a bucket of water. Students imagine them; no props needed.</li>
+      <li><b>One idea, said three times.</b> A picture, then real numbers, then the formula.</li>
+      <li><b>The wrong way first.</b> Show the mistake that looks right, so the right way sticks.</li>
+      <li><b>Ask, then count to 7 silently.</b> Don't answer your own question. Accept answers in Tamil.</li>
+      <li><b>English only where the exam needs it.</b> Formulas and key words in English; the explaining in Tamil.</li>
+    </ul>
+  </section>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let L = [], M = {}, cur = 0, lang = "ta", subj = "maths", chap = 11, subjects = [], index = null;
+try { lang = localStorage.getItem("lang2") || "ta"; } catch(e) {}
+
+const pair = (ta, en) => `<p data-l="ta">${esc(ta)}</p><p data-l="en">${esc(en)}</p>`;
+
+function render(){
+  const l = L[cur];
+  $("#lessons").innerHTML = L.map((x, i) => `<button data-i="${i}" aria-pressed="${i === cur}">${esc(x.short)}</button>`).join("");
+  let t = 0;
+  const steps = l.steps.map((s, i) => {
+    const start = t; t += s.m;
+    const end = i === l.steps.length - 1 ? 40 : t;
+    let h = `<li class="step" data-from="${start}" data-to="${end}"><div class="time"><strong>${start}′</strong>${start}–${end} min</div><div class="body"><span class="tag">${esc(s.tag)}</span>`;
+    if (s.ta) h += `<div class="say"><span class="lab">Speak / பேசுங்கள்</span>${pair(s.ta, s.say)}</div>`;
+    if (s.tNear) h += `<div class="nearmiss"><span class="lab">The mistake that looks right</span>${pair(s.tNear, s.near)}</div>`;
+    if (s.board) h += `<pre class="board" aria-label="Board work">${esc(s.board)}</pre>`;
+    if (s.tAsk) h += `<div class="askbox"><span class="lab">Think question · யோசிக்க ஒரு கேள்வி (ask, then wait 7 seconds)</span>${pair(s.tAsk, s.ask)}<p class="do" data-l="ta">பதில் சரியோ தப்போ, அடுத்த கேள்வி: "ஏன்?" காரணம் சொன்னா தான் பதில் முழுசு.</p><p class="do" data-l="en">Right or wrong, follow up with "Why?" An answer counts only with a reason.</p></div>`;
+    if (s.do) h += `<p class="do">${s.do}</p>`;
+    return h + `</div></li>`;
+  }).join("");
+  const qa = l.qa.map(q => `<details><summary><span data-l="ta">${esc(q[0])}</span> <span data-l="en">${esc(q[1])}</span></summary>${pair(q[2], q[3])}</details>`).join("");
+  $("#lesson").innerHTML = `
+    <span class="eyebrow">Lesson ${esc(l.id)} · 40 minutes</span>
+    <h2 data-l="ta">${esc(l.tTitle)}</h2><h2 data-l="en">${esc(l.title)}</h2>
+    <div class="promise"><span class="eyebrow">Minute 1: say this promise</span>${pair(l.tPromise, l.promise)}</div>
+    <ol class="steps">${steps}</ol>
+    <section class="qa"><h3>மாணவர்கள் கேட்பவை · What students ask</h3>${qa}</section>
+    <section class="mcq"><h3>${(M[l.id]||[]).length} MCQs · பாடம் முடிந்ததும் சோதனை</h3><p class="do" data-l="ta">ஒவ்வொரு கேள்வியும் board-ல எழுதுங்க. 30 வினாடி கொடுங்க, கை தூக்கி பதில் சொல்லட்டும், அப்புறம் "ஏன்?" கேளுங்க. தப்பான options எல்லாம் மாணவர்கள் வழக்கமா செய்யற தப்புகள்.</p><p class="do" data-l="en">Write each question on the board. Give 30 seconds, take a show of hands, then ask "Why?". Every wrong option is a mistake students really make.</p>${(M[l.id]||[]).map((q,i)=>`<div class="q" data-a="${q[3]}"><p class="qt"><b>${i+1}.</b> <span data-l="ta">${esc(q[0])}</span> <span data-l="en">${esc(q[1])}</span></p><div class="opts">${q[2].map((o,j)=>`<button type="button" data-j="${j}">${"ABCD"[j]}. ${esc(o)}</button>`).join("")}</div><div class="why" hidden>${pair(q[4],q[5])}</div></div>`).join("")}</section>`;
+  applyLang(); tick();
+}
+function applyLang(){
+  document.body.classList.toggle("hide-en", lang === "ta");
+  document.body.classList.toggle("hide-ta", lang === "en");
+  document.querySelectorAll("#langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === lang));
+}
+$("#lessons").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  cur = +b.dataset.i; reset(); render();
+  setHash();
+});
+$("#langs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  lang = b.dataset.v; try { localStorage.setItem("lang2", lang); } catch(e) {}
+  applyLang();
+});
+
+let elapsed = 0, timer = null, last = 0;
+function tick(){
+  const left = Math.max(0, 2400 - elapsed);
+  $("#clk").textContent = String(Math.floor(left / 60)).padStart(2, "0") + ":" + String(Math.floor(left % 60)).padStart(2, "0");
+  $("#pg").style.width = (elapsed / 2400 * 100) + "%";
+  const min = elapsed / 60;
+  document.querySelectorAll(".step").forEach(s => s.classList.toggle("now", (timer || elapsed > 0) && min >= +s.dataset.from && min < +s.dataset.to));
+  if (left === 0 && timer) { clearInterval(timer); timer = null; $("#go").textContent = "Start class"; }
+}
+$("#go").addEventListener("click", () => {
+  if (timer) { clearInterval(timer); timer = null; $("#go").textContent = "Resume"; return; }
+  last = Date.now();
+  timer = setInterval(() => { const n = Date.now(); elapsed += (n - last) / 1000; last = n; tick(); }, 500);
+  $("#go").textContent = "Pause";
+});
+function reset(){ if (timer) clearInterval(timer); timer = null; elapsed = 0; $("#go").textContent = "Start class"; tick(); }
+$("#rs").addEventListener("click", reset);
+$("#lesson").addEventListener("click", e => {
+  const b = e.target.closest(".opts button"); if (!b) return;
+  const q = b.closest(".q"), a = +q.dataset.a;
+  q.querySelectorAll(".opts button").forEach(x => { const j = +x.dataset.j; x.classList.toggle("ok", j === a); x.classList.toggle("bad", x === b && j !== a); });
+  q.querySelector(".why").hidden = false;
+});
+
+function setHash(){ try { history.replaceState(null, "", "#" + subj + "-" + chap + (L[cur] ? "-" + L[cur].id.replace(".", "_") : "")); } catch(e) {} }
+async function getJSON(u){ const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
+function head(c){
+  const ch = index.chapters.find(x => x.n === chap);
+  $("#eb").textContent = "CBSE Class 9 · NCERT Ganita Manjari · " + index.title + " · Chapter " + chap;
+  $("#h1ta").textContent = ch.tTitle; $("#h1en").textContent = ch.title;
+  $("#words").innerHTML = c && c.words ? c.words.map(w => `<div class="w"><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("") : "";
+}
+async function loadChapter(n, lessonId){
+  chap = n; reset();
+  $("#chap").value = String(n);
+  const ch = index.chapters.find(x => x.n === n);
+  if (!ch.ready) { L = []; head(null); $("#lessons").innerHTML = ""; $("#lesson").innerHTML = `<div class="empty"><p data-l="ta">இந்த அத்தியாயம் தயாராகிக் கொண்டிருக்கிறது.</p><p data-l="en">This chapter's lessons are being written.</p></div>`; applyLang(); setHash(); return; }
+  try {
+    const c = await getJSON(`data/${subj}/ch${String(n).padStart(2,"0")}.json`);
+    L = c.lessons; M = {}; L.forEach(l => M[l.id] = l.mcq || []);
+    cur = Math.max(0, L.findIndex(l => l.id === lessonId)); head(c); render(); setHash();
+  } catch(e) { $("#lesson").innerHTML = `<div class="empty"><p>Couldn't load this chapter. Check the connection and reload.</p></div>`; }
+}
+$("#chap").addEventListener("change", e => loadChapter(+e.target.value));
+(async () => {
+  try {
+    subjects = await getJSON("data/subjects.json");
+    $("#subj").innerHTML = subjects.map(x => `<option value="${x.id}">${esc(x.tTitle)} · ${esc(x.title)}</option>`).join("");
+    const m = (location.hash.slice(1) || "").match(/^([a-z]+)-(\d+)(?:-(.+))?$/);
+    if (m && subjects.some(x => x.id === m[1])) subj = m[1];
+    $("#subj").value = subj;
+    index = await getJSON(`data/${subj}/index.json`);
+    $("#chap").innerHTML = index.chapters.map(c => `<option value="${c.n}">${c.n}. ${esc(c.tTitle)} · ${esc(c.title)}</option>`).join("");
+    const first = index.chapters.find(c => c.ready) || index.chapters[0];
+    await loadChapter(m ? +m[2] : first.n, m && m[3] ? m[3].replace("_", ".") : undefined);
+  } catch(e) { $("#lesson").innerHTML = `<div class="empty"><p>Couldn't load the course list. Reload the page.</p></div>`; }
+})();
+$("#subj").addEventListener("change", e => { subj = e.target.value; location.hash = subj + "-1"; location.reload(); });
+
+</script>
+</body>
+</html>

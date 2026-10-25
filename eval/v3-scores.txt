@@ -1,0 +1,30 @@
+get     P     hook    P     INPUT
+unsure  0.58  yes     0.83  11.1 Promise: (பொட்டலத்தை உயர்த்திக் காட்ட
+unsure  0.70  unsure  0.78  11.1 Name the parts: இந்த shape-க்கு Engli
+unsure  0.45  unsure  0.70  11.1 Open it: இப்போ பொட்டலத்தை சரிவு வழியா
+unsure  0.47  unsure  0.69  11.1 The formula: பாருங்க, கிட்டத்தட்ட செவ
+unsure  0.52  unsure  0.73  11.1 The common mistake: ஒரு பையன் πrh-னு 
+unsure  0.51  unsure  0.68  11.1 Book examples: Book page 139, Example
+unsure  0.76  unsure  0.74  11.1 Questions: சந்தேகம் இருந்தா தமிழ்லயே 
+unsure  0.44  unsure  0.67  11.1 Close: அரை மணி நேரம் முன்னாடி பொட்டலத
+unsure  0.35  unsure  0.62  11.2 Promise: (ஆரஞ்சைக் காட்டுங்கள்) ஒரு ப
+unsure  0.27  unsure  0.52  11.2 Peel and check: ஒவ்வொரு பெஞ்சும்: ஆரஞ
+unsure  0.37  unsure  0.56  11.2 The formula: உங்க பெஞ்ச்ல எத்தனை வட்ட
+unsure  0.43  unsure  0.67  11.2 The common mistake: சிரட்டைக்கு உள்ள 
+unsure  0.50  unsure  0.67  11.2 Book examples: Example 4. நான் கேட்கற
+unsure  0.48  unsure  0.68  11.2 Questions: சந்தேகம் தமிழ்லயே கேளுங்க.
+unsure  0.52  unsure  0.49  11.2 Close: முதல்ல கையால போட்டி போட்டீங்க.
+unsure  0.40  unsure  0.62  11.3 Promise: (கூம்பையும் குழாயையும் பக்கத
+unsure  0.75  yes     0.85  11.3 Pour: (மெதுவா கொட்டுங்க, வகுப்பு சத்த
+unsure  0.42  unsure  0.46  11.3 The formula: குழாய்ல எவ்வளவு அரிசி கொ
+unsure  0.29  unsure  0.61  11.3 The common mistake: இப்போ உயரமான கூம்
+unsure  0.44  unsure  0.56  11.3 Book examples: Example 8. h = 21, l =
+unsure  0.56  unsure  0.73  11.3 Questions: சந்தேகம் தமிழ்லயே கேளுங்க.
+unsure  0.42  unsure  0.38  11.3 Close: அரிசி வச்சு எண்ணினீங்க. இப்போ 
+unsure  0.35  unsure  0.66  11.4 Promise: (நிரம்பிய மக்கு மேல பந்தைப் 
+unsure  0.32  unsure  0.49  11.4 Spill: (அமுக்கி, வழிஞ்ச தண்ணியை அளங்க
+unsure  0.52  unsure  0.69  11.4 The formula: நம்ம பந்துல r = 3 cm. r 
+unsure  0.46  unsure  0.65  11.4 The common mistake: ஒருத்தன் ⁴⁄₃πr² ப
+unsure  0.29  unsure  0.38  11.4 Book examples: Example 12: கிண்ணம், r
+unsure  0.24  unsure  0.35  11.4 The 1 : 2 : 3 secret: கூம்பு, பந்து, 
+unsure  0.44  unsure  0.52  11.4 Questions and close: சந்தேகம் கேளுங்க

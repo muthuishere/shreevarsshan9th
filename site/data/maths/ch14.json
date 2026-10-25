@@ -1,0 +1,717 @@
+{
+ "subject": "maths",
+ "chapter": 14,
+ "title": "Math of Space: Surface Area and Volume",
+ "tTitle": "இடத்தின் கணிதம்: புறப்பரப்பும் கனஅளவும்",
+ "words": [
+  [
+   "Cone",
+   "கூம்பு · சுண்டல் பொட்டலம்"
+  ],
+  [
+   "Sphere",
+   "கோளம் · லட்டு, கோலிக்குண்டு"
+  ],
+  [
+   "Hemisphere",
+   "அரைக்கோளம் · தேங்காய் சிரட்டை"
+  ],
+  [
+   "Radius r",
+   "ஆரம் · நடுவிலிருந்து ஓரம் வரை"
+  ],
+  [
+   "Height h",
+   "உயரம் · நேராக மேலே"
+  ],
+  [
+   "Slant height l",
+   "சாய்வுயரம் · சரிவில் கீழே"
+  ],
+  [
+   "Surface area",
+   "வெளித்தோல் பரப்பு · cm²"
+  ],
+  [
+   "Volume",
+   "உள்ளே கொள்ளும் அளவு · cm³"
+  ]
+ ],
+ "lessons": [
+  {
+   "id": "11.1",
+   "short": "11.1 கூம்பு பரப்பு",
+   "title": "How much paper is in a sundal cone?",
+   "tTitle": "ஒரு சுண்டல் பொட்டலத்தில் எவ்வளவு பேப்பர்?",
+   "promise": "By the bell, you can tell how much paper a cone needs from just two numbers, without opening it.",
+   "tPromise": "இன்னைக்கு bell அடிக்கறதுக்குள்ள, எந்த கூம்புக்கும் எவ்வளவு பேப்பர் தேவைன்னு, பிரிக்காமலேயே, ரெண்டு நம்பர் வச்சு சொல்லிடுவீங்க.",
+   "steps": [
+    {
+     "m": 3,
+     "tag": "Promise",
+     "ta": "கண்ணை மூடி யோசிங்க: பீச்சுல சுண்டல் விக்கறவர் பழைய newspaper-ஐ வெட்டி பொட்டலம் சுருட்டறார். துண்டு சின்னதா இருந்தா பொட்டலம் மூடாது, சுண்டல் கொட்டிடும். பெருசா இருந்தா பேப்பர் வீண். அப்போ ஒரு பொட்டலத்துக்கு சரியா எவ்வளவு பெரிய துண்டு வேணும், எத்தனை சதுர சென்டிமீட்டர் (cm²)? பொட்டலத்தைப் பிரிக்காமலேயே, ரெண்டே ரெண்டு அளவு வச்சு கண்டுபிடிக்கப் போறோம்.",
+     "say": "Close your eyes: a sundal seller on the beach cuts old newspaper into pieces and rolls cones. Too small a piece and the cone won't close; the sundal spills. Too big and paper is wasted. So exactly how big a piece does one cone need, in square centimetres (cm²)? Today two measurements will tell us, without opening the cone.",
+     "tAsk": "பொட்டலத்தோட எந்த ரெண்டு அளவு தெரிஞ்சா, பேப்பர் அளவு சொல்லிடலாம்?",
+     "ask": "Which two measurements of the cone would tell us the paper size?",
+     "board": "இன்றைய கேள்வி:\n  ஒரு பொட்டலத்துக்கு எத்தனை cm² பேப்பர்?\n  சின்னது → மூடாது    பெருசு → வீண்"
+    },
+    {
+     "m": 5,
+     "tag": "Name the parts",
+     "ta": "(board-ல பெருசா வரைங்க) இந்த shape-க்கு English-ல cone, தமிழ்ல கூம்பு. பம்பரமும் கூம்புதான். மூணு அளவு. அடி வட்டத்தோட நடுவிலிருந்து ஓரம்: radius, r. முனையிலிருந்து நேரா கீழே, உள்ளே: height, h. முனையிலிருந்து சரிவுல, வெளியே: slant height, l. எல்லாரும் சொல்லுங்க: l சரிவு, h நேரா!",
+     "say": "(Draw it big.) This is a cone; a pambaram is a cone too. Three lengths: r from the centre of the base to the edge, h straight down inside, l down the slope outside. Say it: l slope, h straight!",
+     "board": "        முனை\n         /|\n  l     / | h\n (சரிவு) /  | (நேராக, உள்ளே)\n       /___|\n         r  (ஆரம்)\n\nl² = h² + r²   (பித்தாகரஸ்)",
+     "tAsk": "l பெருசா, h பெருசா? ஏன்?",
+     "ask": "Which is longer, l or h? Why?"
+    },
+    {
+     "m": 8,
+     "tag": "Open it",
+     "ta": "பொட்டலத்தை சரிவு வழியா கத்தரிச்சு, தரையில விரிச்சா என்ன வரும்னு யோசிங்க. (board-ல வரைங்க) வட்டம் இல்ல. கை விசிறி மாதிரி ஒரு shape. இதுக்கு sector-னு பேரு. நேரான ஓரம் = l. வளைஞ்ச ஓரம் தான் முன்னாடி அடி வட்டமா இருந்தது, அதனால அதோட நீளம் 2πr.",
+     "say": "Imagine cutting the cone along the slope and laying it flat. (Draw it.) Not a circle: a hand-fan shape called a sector. Its straight edge is l. Its curved edge was the base circle, so it is 2πr long.",
+     "tAsk": "இந்த விசிறியை சின்ன சின்ன முக்கோணமா வெட்டி, ஒண்ணு மேல, ஒண்ணு கீழன்னு மாத்தி அடுக்கினா, என்ன shape வரும்?",
+     "ask": "Cut the fan into thin triangles and lay them one up, one down. What shape appears?",
+     "board": "   விரிச்ச பொட்டலம் (sector)\n        ___\n      /  ⌒  \\   ← வளைஞ்ச ஓரம் = 2πr\n     /       \\\n    l         l\n     \\       /\n       \\ • /     ← முனை"
+    },
+    {
+     "m": 6,
+     "tag": "The formula",
+     "ta": "(board-ல அடுக்கின முக்கோணங்களை வரைங்க) கிட்டத்தட்ட செவ்வகம்! உயரம் = l. நீளம் = வளைஞ்ச ஓரத்துல பாதி = πr. பொட்டலத்துல r = 3 cm, l = 10 cm-னா: 3.14 × 3 × 10 ≈ 94 cm². எழுத்துல: πr × l = πrl. எல்லாரும்: பை ஆர் எல்!",
+     "say": "(Draw the strips stacked.) Almost a rectangle! Height l, length half the curved edge, πr. If r = 3 cm and l = 10 cm: 3.14 × 3 × 10 ≈ 94 cm². In letters: πrl. Everyone: pi r l!",
+     "board": " /\\/\\/\\/\\   ← மேல பாதி ஓரம்\n/\\/\\/\\/\\/    உயரம் = l\n  நீளம் = πr\n\nசுண்டல் பொட்டலம்: r = 3, l = 10 → ≈ 94 cm²\n\nCSA = πrl\nTSA = πrl + πr² = πr(l + r)",
+     "tAsk": "ஏன் நீளம் πr? 2πr இல்ல?",
+     "ask": "Why is the length πr and not 2πr?"
+    },
+    {
+     "m": 4,
+     "tag": "The common mistake",
+     "tNear": "ஒரு பையன் πrh-னு எழுதறான். தப்பு! பேப்பர் சரிவுல தான் சுத்துது. h கூம்புக்கு உள்ளே ஒளிஞ்சிருக்கு, பேப்பர் அதைத் தொடவே தொடாது. r = 6, h = 8, l = 10 வச்சுப் பாருங்க: πrh = 48π, πrl = 60π. பேப்பர் கம்மியா வாங்குனா பொட்டலம் மூடாது!",
+     "near": "A student writes πrh. Wrong: the paper wraps along the slope. h is hidden inside the cone and the paper never touches it. With r = 6, h = 8, l = 10: πrh = 48π but πrl = 60π. Buy too little paper and the cone won't close.",
+     "tAsk": "h-ம் r-ம் மட்டும் தெரிஞ்சா, பேப்பர் கணக்கு எப்படிப் போடுவீங்க?",
+     "ask": "If only h and r are known, how do you get the paper?",
+     "board": "தப்பு:  πrh = π × 6 × 8 = 48π\nசரி:   πrl = π × 6 × 10 = 60π"
+    },
+    {
+     "m": 8,
+     "tag": "Book examples",
+     "ta": "Book page 139, Example 1. நான் கேட்கறேன், நீங்க சொல்லுங்க. r எவ்வளவு? (7) l? (10) Formula? (πrl) 22/7 × 7 × 10. 7-ம் 7-ம் அடிபட்டுப் போகும்: 22 × 10 = 220 cm². Example 2-ல l கொடுக்கல, h = 16, r = 12 தான். முக்கோணம் வரைஞ்சு: l² = 16² + 12² = 256 + 144 = 400, l = 20. இப்போ பக்கத்துல இருக்கறவரோட சேர்ந்து CSA முடிங்க.",
+     "say": "Example 1. I ask, you answer. r? (7) l? (10) Formula? (πrl) 22/7 × 7 × 10: the 7s cancel, 22 × 10 = 220 cm². In Example 2, l isn't given, only h = 16 and r = 12. Draw the triangle: l² = 256 + 144 = 400, so l = 20. Now finish the CSA with your partner.",
+     "board": "Ex 1: r = 7, l = 10\n  CSA = 22/7 × 7 × 10 = 220 cm²\n\nEx 2: h = 16, r = 12, π = 3.14\n  l = √(16² + 12²) = √400 = 20 cm\n  CSA = 3.14 × 12 × 20 = 753.6 cm²\n  TSA = 753.6 + 3.14 × 144 = 1205.76 cm²",
+     "tAsk": "Example 2-ல π = 3.14 ஏன் கொடுத்தாங்க? 22/7 ஏன் இல்ல?",
+     "ask": "Why does Example 2 use 3.14, not 22/7?"
+    },
+    {
+     "m": 6,
+     "tag": "Questions",
+     "ta": "சந்தேகம் இருந்தா தமிழ்லயே கேளுங்க. தப்பான கேள்வின்னு எதுவும் இல்ல. கேட்டவங்களுக்கு ஒரு clap!",
+     "say": "Ask in Tamil or English. There's no such thing as a wrong question. A clap for everyone who asks!",
+     "tAsk": "யோசிங்க: ஐஸ்க்ரீம் கோனுக்கு CSA-வா TSA-வா?",
+     "ask": "Think: does an ice-cream cone use CSA or TSA?",
+     "board": "உங்க சந்தேகம் இங்கே:\n  _______________________"
+    },
+    {
+     "m": 0,
+     "tag": "Close",
+     "ta": "அரை மணி நேரம் முன்னாடி பொட்டலத்தைப் பிரிச்சுதான் பார்த்திருப்பீங்க. இப்போ r, l மட்டும் போதும். நாளைக்கு கடலை வாங்கும்போது கணக்குப் போட்டுப் பாருங்க! Homework: Exercise 11.1, Q1, Q3, Q6.",
+     "say": "Half an hour ago you'd have opened the cone to know. Now r and l are enough. Try it on your next sundal cone. Homework: Exercise 11.1, Q1, Q3 and Q6.",
+     "board": "இன்று கற்றது:\n  CSA = πrl    TSA = πr(l + r)\n  l² = h² + r²\nHW: Ex 11.1  Q1, Q3, Q6",
+     "tAsk": "r = 3, l = 5. CSA எவ்வளவு?",
+     "ask": "Exit question: r = 3, l = 5. CSA? (15π ≈ 47.1 cm²)"
+    }
+   ],
+   "qa": [
+    [
+     "சார், l-ம் h-ம் ஒண்ணுதானே?",
+     "Sir, aren't l and h the same?",
+     "இல்ல. h நேரா உள்ளே, l சரிவுல வெளியே. l எப்பவும் h-ஐ விட நீளம், ஏன்னா அது முக்கோணத்தோட கர்ணம் (hypotenuse).",
+     "No. h goes straight down inside; l runs down the slope outside. l is always longer, because it's the hypotenuse."
+    ],
+    [
+     "ஏன் πr? 2πr இல்லையா?",
+     "Why πr and not 2πr?",
+     "வளைஞ்ச ஓரம் 2πr தான். ஆனா அடுக்கும்போது பாதி மேல, பாதி கீழ போகுது. அதனால் செவ்வகத்தின் நீளம் பாதி, πr.",
+     "The curved edge is 2πr, but when you stack the strips, half the edge goes to the top and half to the bottom. So the rectangle's length is πr."
+    ],
+    [
+     "சுண்டல் பொட்டலத்துக்கு TSA-வா CSA-வா?",
+     "Do we use TSA or CSA for a sundal cone?",
+     "CSA. பொட்டலத்துக்கு அடி மூடி இல்ல. மூடின கூம்பு, இல்லன்னா திடமான கூம்புக்குத்தான் TSA.",
+     "CSA. A sundal cone has no lid. TSA is for a closed or solid cone."
+    ],
+    [
+     "22/7 எப்போ, 3.14 எப்போ?",
+     "When do we use 22/7 and when 3.14?",
+     "கேள்வில சொன்னதை use பண்ணுங்க. சொல்லலன்னா, r 7-ஓட மடங்கா இருந்தா 22/7. 7 அடிபட்டுப் போயிடும், கணக்கு ஈஸி.",
+     "Use what the question says. If it doesn't say, use 22/7 when r is a multiple of 7: the 7 cancels and the sum gets easy."
+    ]
+   ],
+   "mcq": [
+    [
+     "ஒரு கூம்பு: r = 5 cm, l = 12 cm. வளைபரப்பு (CSA) எவ்வளவு? (π = 3.14)",
+     "A cone has r = 5 cm, l = 12 cm. Its CSA? (π = 3.14)",
+     [
+      "188.4 cm²",
+      "376.8 cm²",
+      "78.5 cm²",
+      "266.9 cm²"
+     ],
+     0,
+     "CSA = πrl = 3.14 × 5 × 12 = 188.4. 266.9 என்பது TSA (அடி வட்டம் சேர்த்தது), 78.5 அடி வட்டம் மட்டும்.",
+     "CSA = πrl = 3.14 × 5 × 12 = 188.4. 266.9 is the TSA (base added); 78.5 is the base alone."
+    ],
+    [
+     "h = 8 cm, r = 6 cm. சாய்வுயரம் l?",
+     "h = 8 cm, r = 6 cm. Slant height l?",
+     [
+      "14 cm",
+      "10 cm",
+      "2 cm",
+      "48 cm"
+     ],
+     1,
+     "l² = h² + r² = 64 + 36 = 100, l = 10. 14 என்பது 8 + 6 கூட்டினது, அது தப்பு.",
+     "l² = 64 + 36 = 100, so l = 10. 14 is just 8 + 6 added, which is wrong."
+    ],
+    [
+     "சுண்டல் பொட்டலத்துக்கு தேவையான பேப்பர் அளவு எது?",
+     "The paper for a sundal cone is its:",
+     [
+      "Volume",
+      "TSA",
+      "CSA",
+      "அடி வட்டம் πr²"
+     ],
+     2,
+     "பொட்டலத்துக்கு அடி மூடி இல்ல. வளைஞ்ச பக்கம் மட்டும்: CSA.",
+     "The cone has no lid, only the curved side: CSA."
+    ],
+    [
+     "r = 7 cm, h = 24 cm. CSA? (π = 22/7)",
+     "r = 7 cm, h = 24 cm. CSA? (π = 22/7)",
+     [
+      "528 cm²",
+      "550 cm²",
+      "704 cm²",
+      "1100 cm²"
+     ],
+     1,
+     "முதல்ல l = √(576 + 49) = 25. CSA = 22/7 × 7 × 25 = 550. 528 என்பது h போட்டது (πrh), அது தப்பு.",
+     "First l = √(576 + 49) = 25. CSA = 22/7 × 7 × 25 = 550. 528 uses h (πrh), the classic mistake."
+    ],
+    [
+     "எந்தக் கூம்புக்கும் எப்பவும் உண்மை எது?",
+     "Which is always true for any cone?",
+     [
+      "l = h",
+      "l < h",
+      "l > h",
+      "l = r + h"
+     ],
+     2,
+     "l செங்கோண முக்கோணத்தின் கர்ணம், அதனால எப்பவும் h-ஐ விட நீளம். l = r + h இல்ல; l² = r² + h².",
+     "l is the hypotenuse, so it is always longer than h. Not r + h: it's l² = r² + h²."
+    ]
+   ]
+  },
+  {
+   "id": "11.2",
+   "short": "11.2 கோளம் பரப்பு",
+   "title": "An orange peel covers exactly 4 circles",
+   "tTitle": "ஒரு ஆரஞ்சுத் தோல் சரியா 4 வட்டத்தை மூடும்",
+   "promise": "By the bell, you'll know why a ball's skin is exactly 4 of its circles, and you'll never forget 4πr².",
+   "tPromise": "இன்னைக்கு bell அடிக்கறதுக்குள்ள, ஒரு பந்தோட தோல் ஏன் சரியா 4 வட்டம்னு உங்க கையாலயே கண்டுபிடிப்பீங்க. 4πr² மறக்கவே மாட்டீங்க.",
+   "steps": [
+    {
+     "m": 3,
+     "tag": "Promise",
+     "ta": "யோசிங்க: ஒரு ஆரஞ்சுப் பழம். அதோட தோலை உரிச்சு, தரையில தட்டையா பரப்பினா, ஆரஞ்சு அகலத்துல வரைஞ்ச எத்தனை வட்டத்தை மூடும்? நான் சொல்றேன்: சரியா 4. 3 இல்ல, 5 இல்ல. நம்பறீங்களா?",
+     "say": "Imagine an orange. Peel it and spread the skin flat. How many circles, each as wide as the orange, would it cover? I say exactly 4. Not 3, not 5. Do you believe me?",
+     "tAsk": "கை தூக்குங்க: 2-ன்னு நினைக்கறவங்க? 3? 4? அதுக்கு மேல?",
+     "ask": "Hands up: 2? 3? 4? More?",
+     "board": "ஆரஞ்சுத் தோல் = ?  வட்டம்\n  ○  ○  ○  ○"
+    },
+    {
+     "m": 10,
+     "tag": "Why 4",
+     "ta": "பந்தை சரியா அடைக்கற ஒரு டப்பாவை யோசிங்க. டப்பா அகலம் = பந்து அகலம் = 2r. டப்பா உயரம் = பந்து உயரம் = 2r. டப்பா சுவரோட பரப்பு = சுற்றளவு × உயரம் = 2πr × 2r = 4πr². 2,200 வருஷத்துக்கு முன்னாடி Archimedes கண்டுபிடிச்சார்: பந்தோட தோல் = அந்த டப்பா சுவர்.",
+     "say": "Picture a tin that just fits the ball: width 2r, height 2r. Its wall = circumference × height = 2πr × 2r = 4πr². Archimedes showed 2,200 years ago that the ball's skin equals that wall.",
+     "board": "  ┌──────┐\n  │ (  ) │  உயரம் = 2r\n  └──────┘\n   அகலம் = 2r\nடப்பா சுவர் = 2πr × 2r = 4πr²",
+     "tAsk": "ஒரு வட்டம் πr². அப்போ 4πr² = எத்தனை வட்டம்?",
+     "ask": "One circle is πr². So 4πr² is how many circles?"
+    },
+    {
+     "m": 5,
+     "tag": "The formula",
+     "ta": "ஒரு வட்டத்தோட பரப்பு உங்களுக்குத் தெரியும்: தோசை மாதிரி, πr². கோளம் = 4 வட்டம் = 4πr². ஆரஞ்சுல r = 3 cm-னா: 4 × 3.14 × 9 ≈ 113 cm². இப்போ தேங்காய் சிரட்டையை யோசிங்க: பாதி கோளம், அரைக்கோளம். பாதி தோல்: 2πr². மேல தட்டையான மூடி இருந்தா, ஒரு வட்டம் சேருங்க: 3πr².",
+     "say": "One circle, like a dosa, is πr². A sphere is 4 circles: 4πr². For r = 3 cm: 4 × 3.14 × 9 ≈ 113 cm². Now picture a coconut shell: half a sphere, a hemisphere. Half the skin: 2πr². With a flat lid, add a circle: 3πr².",
+     "board": "Sphere (கோளம்)          = 4πr²\nHemisphere CSA (சிரட்டை) = 2πr²\nHemisphere TSA (+ மூடி)  = 2πr² + πr² = 3πr²",
+     "tAsk": "ஒரு திடமான அரை லட்டு. அதோட மொத்தப் பரப்புக்கு 2πr²-ஆ 3πr²-ஆ?",
+     "ask": "A solid half laddu: total surface 2πr² or 3πr²?"
+    },
+    {
+     "m": 4,
+     "tag": "The common mistake",
+     "tNear": "சிரட்டைக்கு உள்ள பெயிண்ட் அடிக்கணும். ஒருத்தன் 3πr² போடறான். தப்பு! உள்ள வளைஞ்ச பக்கம் மட்டும் தான் இருக்கு, தட்டையான மூடி எதுவும் இல்ல. அதனால 2πr². கேளுங்க: \"இங்க பெயிண்ட் அடிக்க தட்டையான பக்கம் இருக்கா?\"",
+     "near": "Painting the inside of a coconut shell, a student uses 3πr². Wrong: the inside is only curved, with no flat face. So it's 2πr². Ask: \"Is there a flat side to paint here?\"",
+     "board": "சிரட்டை உள்ளே பெயிண்ட்:\n  தப்பு: 3πr²   சரி: 2πr²",
+     "tAsk": "சிரட்டையோட உள்ளேயும் வெளியேயும் பெயிண்ட் அடிச்சா?",
+     "ask": "Paint inside and outside the shell?"
+    },
+    {
+     "m": 10,
+     "tag": "Book examples",
+     "ta": "Example 4. நான் கேட்கறேன், நீங்க சொல்லுங்க. Sphere-க்கு formula? (4πr²) r? (7) 4 × 22/7 × 7 × 7. ஒரு 7 அடிபடும்: 4 × 22 × 7 = 616 cm². Example 5 சிரட்டை மாதிரி, r = 21. CSA-க்கு 2, TSA-க்கு 3. 22/7 × 21 = 66, அதனால 66 × 21 = 1386. CSA = 2 × 1386, TSA = 3 × 1386. பெஞ்ச்ல முடிங்க, முதல்ல முடிச்சவங்க board-க்கு வாங்க.",
+     "say": "Example 4. I ask, you answer. Formula? (4πr²) r? (7) 4 × 22/7 × 7 × 7: one 7 cancels, 4 × 22 × 7 = 616 cm². Example 5 is a coconut shell with r = 21. Use 2 for CSA and 3 for TSA. 22/7 × 21 = 66, so 66 × 21 = 1386. CSA = 2 × 1386, TSA = 3 × 1386. Finish it in benches; the first to finish comes to the board.",
+     "board": "Ex 4: sphere, r = 7\n  4 × 22/7 × 7 × 7 = 616 cm²\n\nEx 5: hemisphere, r = 21\n  CSA = 2 × 22/7 × 21 × 21 = 2772 cm²\n  TSA = 3 × 22/7 × 21 × 21 = 4158 cm²",
+     "tAsk": "r = 21-க்கு ஏன் 22/7 ஈஸி?",
+     "ask": "Why is 22/7 easy when r = 21?"
+    },
+    {
+     "m": 5,
+     "tag": "Questions",
+     "ta": "சந்தேகம் தமிழ்லயே கேளுங்க. கேட்டவங்களுக்கு ஒரு clap!",
+     "say": "Ask in Tamil or English. A clap for everyone who asks!",
+     "tAsk": "யோசிங்க: r ரெண்டு மடங்கானா, தோல் எத்தனை மடங்கு?",
+     "ask": "Think: if r doubles, how many times the skin?",
+     "board": "உங்க சந்தேகம் இங்கே:\n  _______________________"
+    },
+    {
+     "m": 3,
+     "tag": "Close",
+     "ta": "முதல்ல கையால போட்டி போட்டீங்க. இப்போ formula வச்சு நிரூபிக்கலாம். Homework: Exercise 11.2, Q2, Q5, Q9.",
+     "say": "You bet with your hands. Now you can prove it with a formula. Homework: Exercise 11.2, Q2, Q5 and Q9.",
+     "board": "இன்று கற்றது:\n  கோளம் 4πr²   அரைக்கோளம் 2πr² / 3πr²\nHW: Ex 11.2  Q2, Q5, Q9",
+     "tAsk": "r = 7 கோலிக்குண்டு. பரப்பு?",
+     "ask": "Exit: a marble with r = 7. Surface? (616 cm²)"
+    }
+   ],
+   "qa": [
+    [
+     "சார், ஏன் சரியா 4? அதிர்ஷ்டமா?",
+     "Sir, why exactly 4? Is it luck?",
+     "இல்ல. 2,200 வருஷத்துக்கு முன்னாடி Archimedes நிரூபிச்சார்: பந்தை சரியா அடைக்கற டப்பாவோட (cylinder) சுவர் பரப்பு 2πr × 2r = 4πr².",
+     "No. Archimedes proved it 2,200 years ago: the wall of the tin that just fits the ball is 2πr × 2r = 4πr²."
+    ],
+    [
+     "Diameter கொடுத்திருக்காங்க, என்ன பண்றது?",
+     "The diameter is given. What do I do?",
+     "முதல்ல பாதியாக்குங்க, r = d ÷ 2. இந்த chapter-ல நிறைய mark போறது d-ஐ r-ஆ போடறதுனால தான்.",
+     "Halve it first: r = d ÷ 2. Most lost marks in this chapter come from using d as r."
+    ],
+    [
+     "லட்டு கோளமா?",
+     "Is a laddu a sphere?",
+     "கிட்டத்தட்ட! கோலிக்குண்டு இன்னும் சரியான கோளம். பூமியும் கிட்டத்தட்ட கோளம் தான்.",
+     "Almost! A marble is a better sphere. The Earth is almost a sphere too."
+    ],
+    [
+     "தோலுக்கு thickness இருக்கே?",
+     "But the peel has thickness?",
+     "Activity-க்கு பரவாயில்ல. கணக்குல பரப்புக்கு thickness கிடையாது.",
+     "Fine for the activity. In maths, a surface has no thickness."
+    ]
+   ],
+   "mcq": [
+    [
+     "கோளம், r = 14 cm. பரப்பு? (π = 22/7)",
+     "A sphere with r = 14 cm. Surface area? (π = 22/7)",
+     [
+      "616 cm²",
+      "1232 cm²",
+      "2464 cm²",
+      "1848 cm²"
+     ],
+     2,
+     "4πr² = 4 × 22/7 × 196 = 2464. 1232 என்பது 2πr², அரைக்கோளம் மட்டும்.",
+     "4πr² = 4 × 22/7 × 196 = 2464. 1232 is 2πr², only half."
+    ],
+    [
+     "சிரட்டை (r = 7 cm) உள்ளே மட்டும் பெயிண்ட். எவ்வளவு பரப்பு?",
+     "Paint only the inside of a coconut shell, r = 7 cm. Area?",
+     [
+      "308 cm²",
+      "462 cm²",
+      "616 cm²",
+      "154 cm²"
+     ],
+     0,
+     "உள்ளே வளைஞ்ச பக்கம் மட்டும்: 2πr² = 2 × 22/7 × 49 = 308. 462 (3πr²) மூடி சேர்த்தது, இங்க மூடி இல்ல.",
+     "Inside is curved only: 2πr² = 308. 462 (3πr²) adds a flat lid that isn't there."
+    ],
+    [
+     "திடமான அரைக்கோளம், r = 7 cm. மொத்தப் பரப்பு (TSA)?",
+     "A solid hemisphere, r = 7 cm. TSA?",
+     [
+      "308 cm²",
+      "462 cm²",
+      "616 cm²",
+      "154 cm²"
+     ],
+     1,
+     "வளைஞ்ச பக்கம் 2πr² + தட்டை வட்டம் πr² = 3πr² = 462.",
+     "Curved 2πr² + flat circle πr² = 3πr² = 462."
+    ],
+    [
+     "பந்தின் ஆரம் இருமடங்கானால், பரப்பு எத்தனை மடங்கு?",
+     "If a ball's radius doubles, its surface area becomes:",
+     [
+      "2 மடங்கு",
+      "4 மடங்கு",
+      "8 மடங்கு",
+      "16 மடங்கு"
+     ],
+     1,
+     "பரப்பில் r² இருக்கு: 2 × 2 = 4 மடங்கு. 8 மடங்கு volume-க்கு.",
+     "Area has r²: 2 × 2 = 4 times. 8 times is for volume."
+    ],
+    [
+     "கோளத்தின் விட்டம் 14 cm. பரப்பு? (π = 22/7)",
+     "A sphere's diameter is 14 cm. Surface area?",
+     [
+      "2464 cm²",
+      "616 cm²",
+      "154 cm²",
+      "1232 cm²"
+     ],
+     1,
+     "முதல்ல r = 14 ÷ 2 = 7. 4 × 22/7 × 49 = 616. 2464 என்பது 14-ஐ r-ஆ போட்டது.",
+     "First r = 7. 4 × 22/7 × 49 = 616. 2464 comes from using 14 as r."
+    ]
+   ]
+  },
+  {
+   "id": "11.3",
+   "short": "11.3 கூம்பு கனஅளவு",
+   "title": "Three cones of rice fill one tumbler",
+   "tTitle": "மூணு கூம்பு அரிசி ஒரு டம்ளரை நிரப்பும்",
+   "promise": "By the bell, you'll see with your own eyes why a cone holds exactly one third, and you'll find any cone's volume.",
+   "tPromise": "இன்னைக்கு bell அடிக்கறதுக்குள்ள, கூம்பு ஏன் சரியா மூணுல ஒரு பங்கு மட்டும் கொள்ளும்னு உங்க கண்ணாலயே பார்ப்பீங்க.",
+   "steps": [
+    {
+     "m": 3,
+     "tag": "Promise",
+     "ta": "யோசிங்க: ஒரு சுண்டல் பொட்டலம், ஒரு டம்ளர். ரெண்டுக்கும் அடி அகலம் ஒண்ணு, உயரம் ஒண்ணு. பொட்டலத்துல அரிசி நிரப்பி டம்ளர்ல கொட்டினா, எத்தனை தடவையில டம்ளர் நிரம்பும்? நோட்டுல guess எழுதுங்க.",
+     "say": "Imagine a sundal cone and a tumbler with the same base and same height. Fill the cone with rice and pour into the tumbler. How many pours to fill it? Write your guess in your notebook.",
+     "tAsk": "உங்க guess: 2? 3? 4?",
+     "ask": "Your guess: 2? 3? 4?",
+     "board": "  /\\      |‾‾|\n /  \\     |  |\n/____\\    |__|\n அதே r, அதே h\nஎத்தனை பொட்டலம் = 1 டம்ளர்?"
+    },
+    {
+     "m": 7,
+     "tag": "Think it through",
+     "ta": "பொட்டலம் கீழே அகலம், மேலே கூர்மை. டம்ளர் மேலேயும் அகலம். அதனால பொட்டலம் பாதி கூட கொள்ளாது. கணக்கு போட்டு பார்த்தா சரியா மூணுல ஒரு பங்கு! மூணு பொட்டலம் = ஒரு டம்ளர். உங்கள்ல யார் 3-ன்னு எழுதினீங்க?",
+     "say": "The cone narrows to a point; the tumbler stays wide all the way. So the cone holds less than half. The maths says exactly one third: three cones fill one tumbler. Who wrote 3?",
+     "board": "1 டம்ளர் = 3 பொட்டலம்\n1 பொட்டலம் = ⅓ டம்ளர்",
+     "tAsk": "பொட்டலத்தை மேலே பாதி உயரத்துல வெட்டினா, கீழ் பாதியில அதிக அரிசியா, மேல் பாதியிலயா?",
+     "ask": "Cut the cone at half height: more rice in the bottom half or the top half?"
+    },
+    {
+     "m": 5,
+     "tag": "The formula",
+     "ta": "டம்ளர் (cylinder) volume உங்களுக்குத் தெரியும்: அடி வட்டம் × உயரம் = πr²h. r = 3 cm, h = 10 cm-னா: 3.14 × 9 × 10 ≈ 283 cm³. பொட்டலம் அதுல மூணுல ஒண்ணு: ≈ 94 cm³. எழுத்துல: V = ⅓ πr²h. (நிறுத்துங்க) மூணுல... ஒண்ணு!",
+     "say": "You know the tumbler: base circle × height = πr²h. r = 3, h = 10: ≈ 283 cm³. The cone is a third: ≈ 94 cm³. In letters: V = ⅓πr²h. (Pause.) One... third!",
+     "board": "Cylinder  V = πr²h        (r=3, h=10 → ≈ 283 cm³)\nCone      V = ⅓ πr²h      (≈ 94 cm³)\n           அதே r, அதே h மட்டும்!",
+     "tAsk": "Cone volume-க்கு l வேணுமா, h வேணுமா?",
+     "ask": "Does cone volume need l or h?"
+    },
+    {
+     "m": 4,
+     "tag": "The common mistake",
+     "tNear": "ஒருத்தன் பெரிய டம்ளரோட volume எடுத்து ⅓ போடறான், ஆனா பொட்டலம் சின்னது. தப்பு! ⅓ வேலை செய்யணும்னா r-ம் h-ம் ரெண்டும் ஒண்ணா இருக்கணும். இன்னொருத்தன் h-க்கு பதிலா l போடறான். அதுவும் தப்பு. Volume-க்கு நேரான உயரம் h தான்.",
+     "near": "One student takes ⅓ of a bigger tumbler; wrong, r and h must both match. Another puts l in place of h; also wrong. Volume uses the straight height h.",
+     "board": "தப்பு: ⅓ π r² l\nசரி:  ⅓ π r² h",
+     "tAsk": "h = 4, l = 5 கொடுத்தா, r என்ன?",
+     "ask": "h = 4, l = 5: what is r? (3)"
+    },
+    {
+     "m": 11,
+     "tag": "Book examples",
+     "ta": "Example 8. h = 21, l = 28. r கொடுக்கல! முக்கோணம் வரைங்க: l கர்ணம். r² = 28² − 21² = 784 − 441 = 343. Formula-க்கு r² தான் வேணும், அதனால √ எடுக்கவே வேண்டாம்! V = ⅓ × 22/7 × 343 × 21. 21 ÷ 3 = 7, அந்த 7 22/7-ஓட 7-ஐ அடிச்சிடும். மீதி 22 × 343 = 7546 cm³. Example 9 பெஞ்ச்ல.",
+     "say": "Example 8: h = 21, l = 28, no r! Draw the triangle; l is the hypotenuse. r² = 784 − 441 = 343. The formula needs r², so no square root at all! V = ⅓ × 22/7 × 343 × 21. 21 ÷ 3 = 7, which cancels the 7 in 22/7. That leaves 22 × 343 = 7546 cm³. Example 9 in benches.",
+     "board": "Ex 8: h = 21, l = 28\n  r² = 28² − 21² = 343   (√ தேவையில்ல!)\n  V = ⅓ × 22/7 × 343 × 21 = 22 × 343 = 7546 cm³",
+     "tAsk": "r² மட்டும் போதும்னா √ ஏன் எடுக்கணும்?",
+     "ask": "If the formula needs only r², why take the square root?"
+    },
+    {
+     "m": 6,
+     "tag": "Questions",
+     "ta": "சந்தேகம் தமிழ்லயே கேளுங்க. கேட்டவங்களுக்கு ஒரு clap!",
+     "say": "Ask in Tamil or English. A clap for everyone who asks!",
+     "tAsk": "யோசிங்க: ஒரு லிட்டர் எத்தனை cm³?",
+     "ask": "Think: how many cm³ in a litre?",
+     "board": "உங்க சந்தேகம் இங்கே:\n  _______________________"
+    },
+    {
+     "m": 4,
+     "tag": "Close",
+     "ta": "அரிசி வச்சு எண்ணினீங்க. இப்போ அந்த எண்ணற வேலையை formula செய்யும். Homework: Exercise 11.3, Q2, Q4, Q7.",
+     "say": "You counted with rice. Now the formula does the counting. Homework: Exercise 11.3, Q2, Q4 and Q7.",
+     "board": "இன்று கற்றது:\n  Cone V = ⅓ πr²h\n  l கொடுத்தா → முதல்ல h அல்லது r\nHW: Ex 11.3  Q2, Q4, Q7",
+     "tAsk": "r = 3, h = 7. Volume?",
+     "ask": "Exit: r = 3, h = 7. Volume? (66 cm³)"
+    }
+   ],
+   "qa": [
+    [
+     "சார், ஏன் ⅓? ½ இல்லையா?",
+     "Sir, why ⅓ and not ½?",
+     "கூம்பு மேல போகப் போக கூர்மையாகுது. அதனால அரிசி பெரும்பாலும் அடியில தான். சரியான நிரூபணம் 12-ஆம் வகுப்புல வரும். இப்போதைக்கு அரிசி சொல்லிருச்சு: ⅓.",
+     "The cone gets sharper as it goes up, so most of the rice sits near the bottom. The exact proof comes in Class 12. For now, the rice has shown us: ⅓."
+    ],
+    [
+     "Volume formula-ல l போடலாமா?",
+     "Can I put l in the volume formula?",
+     "கூடாது. Volume-க்கு நேரான உயரம் h தான். l கொடுத்தா, பித்தாகரஸ் வச்சு முதல்ல h அல்லது r கண்டுபிடிங்க.",
+     "No. Volume uses the straight height h. If l is given, find h or r with Pythagoras first."
+    ],
+    [
+     "ஒரு லிட்டர் எத்தனை cm³?",
+     "How many cm³ in a litre?",
+     "1 லிட்டர் = 1000 cm³. ஒரு லிட்டர் பால் பாக்கெட் = 1000 cm³.",
+     "1 litre = 1000 cm³. A one-litre milk packet holds 1000 cm³."
+    ],
+    [
+     "பிரமிடுக்கும் ⅓-ஆ?",
+     "Is a pyramid also ⅓?",
+     "ஆமா! கூர் முனை இருக்கற எந்த shape-க்கும் ⅓ × அடிப்பரப்பு × உயரம்.",
+     "Yes! Any shape that ends in a point is ⅓ × base area × height."
+    ]
+   ],
+   "mcq": [
+    [
+     "கூம்பு, r = 7 cm, h = 6 cm. Volume? (π = 22/7)",
+     "A cone with r = 7 cm, h = 6 cm. Volume?",
+     [
+      "924 cm³",
+      "308 cm³",
+      "154 cm³",
+      "616 cm³"
+     ],
+     1,
+     "⅓ × 22/7 × 49 × 6 = 308. 924 என்பது ⅓ மறந்தது, அது டம்ளர் (cylinder) volume.",
+     "⅓ × 22/7 × 49 × 6 = 308. 924 forgets the ⅓; that's the cylinder."
+    ],
+    [
+     "ஒரு டம்ளர் 300 cm³. அதே r, அதே h உள்ள கூம்பு?",
+     "A cylinder holds 300 cm³. A cone with the same r and h holds:",
+     [
+      "150 cm³",
+      "100 cm³",
+      "300 cm³",
+      "900 cm³"
+     ],
+     1,
+     "கூம்பு = ⅓ × டம்ளர் = 100. 150 என்பது ½, அது தப்பு.",
+     "Cone = ⅓ of the cylinder = 100. 150 is ½, which is wrong."
+    ],
+    [
+     "r = 3 cm, l = 5 cm. Volume? (π = 3.14)",
+     "r = 3 cm, l = 5 cm. Volume? (π = 3.14)",
+     [
+      "47.1 cm³",
+      "37.68 cm³",
+      "113.04 cm³",
+      "28.26 cm³"
+     ],
+     1,
+     "முதல்ல h = √(25 − 9) = 4. ⅓ × 3.14 × 9 × 4 = 37.68. 47.1 என்பது l போட்டது.",
+     "First h = √(25 − 9) = 4. ⅓ × 3.14 × 9 × 4 = 37.68. 47.1 wrongly uses l."
+    ],
+    [
+     "கூம்பின் volume-க்கு எந்த உயரம்?",
+     "Cone volume uses which height?",
+     [
+      "சாய்வுயரம் l",
+      "நேர் உயரம் h",
+      "l + h",
+      "h இல்லாம r மட்டும்"
+     ],
+     1,
+     "Volume உள்ளே இருக்கற இடம், அதனால நேர் உயரம் h. l பரப்புக்கு மட்டும்.",
+     "Volume is the space inside, so the straight height h. l is for area only."
+    ],
+    [
+     "கூம்பு 2000 cm³. எத்தனை லிட்டர்?",
+     "A cone holds 2000 cm³. How many litres?",
+     [
+      "20 லிட்டர்",
+      "2 லிட்டர்",
+      "0.2 லிட்டர்",
+      "200 லிட்டர்"
+     ],
+     1,
+     "1 லிட்டர் = 1000 cm³. 2000 ÷ 1000 = 2.",
+     "1 litre = 1000 cm³, so 2000 ÷ 1000 = 2."
+    ]
+   ]
+  },
+  {
+   "id": "11.4",
+   "short": "11.4 கோளம் கனஅளவு",
+   "title": "How much water does a ball push out of a bucket?",
+   "tTitle": "ஒரு பந்து வாளியிலிருந்து எவ்வளவு தண்ணீரை வெளியே தள்ளும்?",
+   "promise": "By the bell, you'll say how much water a ball pushes out before it touches the water.",
+   "tPromise": "இன்னைக்கு bell அடிக்கறதுக்குள்ள, பந்து தண்ணில விழறதுக்கு முன்னாடியே எவ்வளவு தண்ணீர் வழியும்னு சொல்லிடுவீங்க.",
+   "steps": [
+    {
+     "m": 3,
+     "tag": "Promise",
+     "ta": "யோசிங்க: விளிம்பு வரைக்கும் தண்ணி நிரம்பின வாளி. அதுல ஒரு cricket ball-ஐ அமுக்கறீங்க. தண்ணி வெளியே வழியும். எவ்வளவு? class முடியறதுக்குள்ள, பந்தைத் தொடாமலேயே நீங்க சொல்லிடுவீங்க.",
+     "say": "Imagine a bucket full to the brim. Push a cricket ball in and water spills. How much? By the end of class you'll know without touching the ball.",
+     "board": "   ●  ↓\n|~~~~~~~~|  ← விளிம்பு வரை தண்ணி\n|        |\n|________|\nவழியும் தண்ணி = ?",
+     "tAsk": "வழியற தண்ணி எதுக்குச் சமம்?",
+     "ask": "What does the spilled water equal?"
+    },
+    {
+     "m": 6,
+     "tag": "Spill",
+     "ta": "வெளியே வந்த தண்ணி, பந்து உள்ளே எடுத்துக்கிட்ட இடத்துக்கு சரியா சமம். அந்த இடம் தான் volume, கனஅளவு. அதனால பந்தோட volume தெரிஞ்சா, தண்ணி அளவும் தெரியும்.",
+     "say": "The water that came out is exactly the space the ball took. That space is the volume. Know the ball's volume and you know the spill.",
+     "tAsk": "பந்தோட ஆரம் ரெண்டு மடங்கா இருந்தா, எத்தனை மடங்கு தண்ணி வழியும்?",
+     "ask": "If the ball's radius were double, how many times more water would spill?",
+     "do": "Let them say 2 first. Don't correct it yet; the answer, 8, comes next.",
+     "board": "வழிஞ்ச தண்ணி = பந்தின் volume"
+    },
+    {
+     "m": 6,
+     "tag": "The formula",
+     "ta": "V = ⁴⁄₃ πr³. இங்க சின்ன 3 தான் முக்கியம்: r × r × r. Cricket ball-ல r ≈ 3.5 cm. 3.5³ ≈ 43. 4/3 × 3.14 × 43 ≈ 180 cm³. கிட்டத்தட்ட ஒரு டம்ளர் தண்ணி! r ரெண்டு மடங்கானா, 2 × 2 × 2 = 8 மடங்கு தண்ணி. சிரட்டைக்கு பாதி: ⅔ πr³.",
+     "say": "V = ⁴⁄₃πr³. The small 3 matters: r × r × r. A cricket ball has r ≈ 3.5 cm, so ≈ 180 cm³, almost a tumbler of water. Double r and it's 2 × 2 × 2 = 8 times. A hemisphere holds half: ⅔πr³.",
+     "board": "Sphere      V = ⁴⁄₃ πr³    (cricket ball ≈ 180 cm³)\nHemisphere  V = ⅔ πr³\nr → 2r  ⇒  V → 2³ = 8 மடங்கு",
+     "tAsk": "r மூணு மடங்கானா, தண்ணி எத்தனை மடங்கு?",
+     "ask": "If r triples, how many times the water? (27)"
+    },
+    {
+     "m": 4,
+     "tag": "The common mistake",
+     "tNear": "ஒருத்தன் ⁴⁄₃πr² போட்டு cm² பதில் சொல்றான். கேளுங்க: \"தண்ணியை cm²-ல அளக்க முடியுமா?\" பரப்பு r², தோல். கனஅளவு r³, உள்ளே. ஒவ்வொரு பதிலுக்கும் unit பாருங்க.",
+     "near": "A student writes ⁴⁄₃πr² and answers in cm². Ask: \"Can you measure water in cm²?\" Area is r², the skin. Volume is r³, the inside. Check the unit on every answer.",
+     "board": "பரப்பு: r²  → cm²  (தோல்)\nகனஅளவு: r³ → cm³  (உள்ளே)",
+     "tAsk": "ஒரு பதில்ல cm² வந்தா, அது தோலா, உள்ளேயா?",
+     "ask": "If an answer comes out in cm², is it skin or inside?"
+    },
+    {
+     "m": 9,
+     "tag": "Book examples",
+     "ta": "Example 12: கிண்ணம், r = 3.5. Trick: 3.5 = 7/2. 3.5³ = 7 × 7 × 7 ÷ (2 × 2 × 2) = 343/8. V = 2/3 × 22/7 × 343/8. 343 ÷ 7 = 49. 2/3 × 22 × 49/8 ≈ 89.8 cm³. லிட்டருக்கு 1000-ஆல வகுங்க: 0.0898 லிட்டர். ஒரு டம்ளர்ல பாதி கூட இல்ல! Example 10 பெஞ்ச்ல.",
+     "say": "Example 12: a bowl with r = 3.5. Trick: 3.5 = 7/2, so 3.5³ = 343/8. V = 2/3 × 22/7 × 343/8. 343 ÷ 7 = 49, giving 2/3 × 22 × 49/8 ≈ 89.8 cm³. Divide by 1000 for litres: 0.0898 litre, less than half a tumbler! Example 10 in benches.",
+     "board": "Ex 12: bowl (கிண்ணம்), r = 3.5 = 7/2\n  V = 2/3 × 22/7 × 343/8 ≈ 89.8 cm³ ≈ 0.0898 litre\n\nEx 10: r = 11.2\n  V = 4/3 × 22/7 × 11.2³ ≈ 5887.32 cm³",
+     "tAsk": "0.0898 லிட்டர்: ஒரு டம்ளரை விட அதிகமா, குறைவா?",
+     "ask": "0.0898 litre: more or less than a tumbler?"
+    },
+    {
+     "m": 6,
+     "tag": "The 1 : 2 : 3 secret",
+     "ta": "மூணு shape யோசிங்க, மூணுக்கும் ஆரம் r, உயரம் 2r: ஒரு கூம்பு, ஒரு பந்து, ஒரு டப்பா. கூம்பு = ⅓ × πr² × 2r = ⅔πr³. பந்து = ⁴⁄₃πr³. டப்பா = πr² × 2r = 2πr³. விகிதம் 1 : 2 : 3! இதைக் கண்டுபிடிச்ச Archimedes-க்கு அவ்வளவு சந்தோஷம், அவரோட கல்லறையில இதையே வரையச் சொன்னார்.",
+     "say": "Three shapes, all radius r and height 2r: a cone, a ball, a tin. Cone ⅔πr³, ball ⁴⁄₃πr³, tin 2πr³. 1 : 2 : 3! Archimedes was so pleased he asked for it on his grave.",
+     "board": "கூம்பு : பந்து : குழாய்\n ⅔πr³ : ⁴⁄₃πr³ : 2πr³  =  1 : 2 : 3",
+     "tAsk": "டப்பாவுல பந்தைப் போட்டா, மீதி இடம் டப்பாவுல எத்தனை பங்கு?",
+     "ask": "Put the ball in the tin. What fraction of the tin is left empty? (⅓)"
+    },
+    {
+     "m": 6,
+     "tag": "Questions and close",
+     "ta": "சந்தேகம் கேளுங்க. இப்போ தண்ணி தெறிக்கறதுக்கு முன்னாடியே எவ்வளவு வழியும்னு சொல்லிடுவீங்க. Homework: Exercise 11.4, Q1, Q4, Q8.",
+     "say": "Ask your doubts. Now you can say how much water will spill before the splash. Homework: Exercise 11.4, Q1, Q4 and Q8.",
+     "board": "இன்று கற்றது:\n  கோளம் V = ⁴⁄₃ πr³   அரைக்கோளம் V = ⅔ πr³\n  கூம்பு : பந்து : டப்பா = 1 : 2 : 3\nHW: Ex 11.4  Q1, Q4, Q8",
+     "tAsk": "r = 3. Volume?",
+     "ask": "Exit: r = 3. Volume? (36π ≈ 113.1 cm³)"
+    }
+   ],
+   "qa": [
+    [
+     "⁴⁄₃ எங்கிருந்து வருது சார்?",
+     "Where does ⁴⁄₃ come from, sir?",
+     "1 : 2 : 3 வச்சுப் பாருங்க. குழாய் 2πr³. பந்து அதுல மூணுல ரெண்டு: ⅔ × 2πr³ = ⁴⁄₃πr³.",
+     "Use the 1 : 2 : 3. The tube is 2πr³, and the ball is two thirds of it: ⅔ × 2πr³ = ⁴⁄₃πr³."
+    ],
+    [
+     "Archimedes \"Eureka\" கதை உண்மையா?",
+     "Is the Archimedes \"Eureka\" story true?",
+     "குளிக்கும்போது தண்ணி ஏறறதைப் பார்த்து \"Eureka!\"ன்னு கத்தினார்னு கதை. கதை உண்மையா தெரியல, ஆனா தண்ணி இடம் மாறுற idea அவரோடது தான்.",
+     "The story says he saw the bath water rise and shouted \"Eureka!\" We can't be sure it happened, but the idea of displaced water is really his."
+    ],
+    [
+     "3.5³ வேகமா எப்படி போடறது?",
+     "How do I cube 3.5 fast?",
+     "3.5 = 7/2. அதனால 3.5³ = 343/8. 22/7 கூட 7 அடிபட்டுப் போயிடும்.",
+     "3.5 = 7/2, so 3.5³ = 343/8. The 7 cancels with 22/7."
+    ],
+    [
+     "Density கேள்வில எதைப் பெருக்கணும்?",
+     "In a density question, what do I multiply?",
+     "நிறை = கனஅளவு × அடர்த்தி. V-ஐ cm³-ல கண்டுபிடிச்சு, g/cm³-ஆல பெருக்கி, kg-க்கு 1000-ஆல வகுங்க (Example 11, குண்டு எறிதல்).",
+     "Mass = volume × density. Find V in cm³, multiply by g/cm³, divide by 1000 for kg (Example 11, the shot-put)."
+    ]
+   ],
+   "mcq": [
+    [
+     "கோளம், r = 3 cm. Volume? (π = 3.14)",
+     "A sphere with r = 3 cm. Volume?",
+     [
+      "37.68 cm³",
+      "113.04 cm³",
+      "226.08 cm³",
+      "28.26 cm³"
+     ],
+     1,
+     "4/3 × 3.14 × 27 = 113.04. 37.68 என்பது r² போட்டது (9), r³ (27) வேணும்.",
+     "4/3 × 3.14 × 27 = 113.04. 37.68 uses r² = 9 in place of r³ = 27."
+    ],
+    [
+     "பந்தின் ஆரம் இருமடங்கானால், volume எத்தனை மடங்கு?",
+     "If a ball's radius doubles, its volume becomes:",
+     [
+      "2 மடங்கு",
+      "4 மடங்கு",
+      "6 மடங்கு",
+      "8 மடங்கு"
+     ],
+     3,
+     "Volume-ல r³: 2 × 2 × 2 = 8. 4 மடங்கு பரப்புக்கு.",
+     "Volume has r³: 2 × 2 × 2 = 8. 4 times is for area."
+    ],
+    [
+     "அரைக்கோளக் கிண்ணம், r = 21 cm. எவ்வளவு தண்ணீர் கொள்ளும்? (π = 22/7)",
+     "A hemispherical bowl, r = 21 cm. How much water does it hold?",
+     [
+      "38808 cm³",
+      "19404 cm³",
+      "2772 cm³",
+      "9702 cm³"
+     ],
+     1,
+     "⅔ × 22/7 × 9261 = 19404. 38808 முழுக் கோளம், 2772 cm² பரப்பு (volume இல்ல).",
+     "⅔ × 22/7 × 9261 = 19404. 38808 is the whole sphere; 2772 is the area, not volume."
+    ],
+    [
+     "கூம்பு, பந்து, டப்பா: மூணுக்கும் ஆரம் r, உயரம் 2r. Volume விகிதம்?",
+     "Cone, sphere, cylinder, all radius r and height 2r. Volume ratio?",
+     [
+      "1 : 2 : 3",
+      "1 : 3 : 2",
+      "3 : 2 : 1",
+      "1 : 1 : 1"
+     ],
+     0,
+     "⅔πr³ : ⁴⁄₃πr³ : 2πr³ = 2 : 4 : 6 = 1 : 2 : 3.",
+     "⅔πr³ : ⁴⁄₃πr³ : 2πr³ = 2 : 4 : 6 = 1 : 2 : 3."
+    ],
+    [
+     "நிரம்பிய வாளியில r = 7 cm பந்தை அமுக்கினா, எவ்வளவு தண்ணீர் வழியும்? (π = 22/7)",
+     "Push a ball with r = 7 cm into a brim-full bucket. How much water spills?",
+     [
+      "0.616 லிட்டர்",
+      "≈ 1.44 லிட்டர்",
+      "≈ 14.4 லிட்டர்",
+      "≈ 0.144 லிட்டர்"
+     ],
+     1,
+     "4/3 × 22/7 × 343 ≈ 1437 cm³ ≈ 1.44 லிட்டர். 0.616 என்பது பரப்பு 616 cm² (தோல், தண்ணீர் இல்ல).",
+     "4/3 × 22/7 × 343 ≈ 1437 cm³ ≈ 1.44 litres. 0.616 comes from the area 616 cm², the skin, not water."
+    ]
+   ]
+  }
+ ],
+ "source": "Draft from the old NCERT book (ch 11); examples and exercise numbers still point to the old book"
+}

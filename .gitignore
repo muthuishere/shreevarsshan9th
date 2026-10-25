@@ -1,0 +1,5 @@
+books/
+site/data/maths/_work/
+.DS_Store
+*.zip
+eval/*-raw.jsonl

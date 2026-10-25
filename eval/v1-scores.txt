@@ -1,0 +1,30 @@
+get     P     hook    P     INPUT
+unsure  0.24  unsure  0.48  11.1 Promise: Hold up the cone. "This is an ice-cream cone. A 
+unsure  0.38  unsure  0.36  11.1 Make the cone: Spin the triangle on its string. "A triang
+unsure  0.26  unsure  0.39  11.1 Cut it open: Cut the cone along its slant height and flat
+unsure  0.22  no      0.20  11.1 The idea: "Rectangle height: l. Rectangle length: half th
+unsure  0.24  unsure  0.41  11.1 Near miss: A student writes CSA = πrh. Show both on a 6-8
+unsure  0.39  unsure  0.37  11.1 Worked examples: Example 1 together, Example 2 in pairs. 
+unsure  0.49  unsure  0.45  11.1 Questions: Open the floor. Take questions in Tamil or Eng
+unsure  0.27  unsure  0.31  11.1 Close: "Ten minutes ago you'd have unrolled the cone. Now
+unsure  0.33  unsure  0.64  11.2 Promise: Hold up an orange. "I'll bet this skin covers ex
+unsure  0.31  unsure  0.53  11.2 The test: Each bench traces four circles with the orange'
+unsure  0.33  unsure  0.37  11.2 The idea: "One circle is πr². Four circles: 4πr². That's 
+unsure  0.26  unsure  0.48  11.2 Near miss: Painting the inside of a bowl: a student uses 
+unsure  0.39  unsure  0.52  11.2 Worked examples: Example 4 together, Example 5 on benches
+unsure  0.26  unsure  0.50  11.2 Questions: Questions in either language. Use the list bel
+unsure  0.27  unsure  0.32  11.2 Close: "You bet with your hands an hour ago. Now you can 
+unsure  0.43  unsure  0.67  11.3 Promise: Put the cone beside the cylinder. "Same base, sa
+unsure  0.59  unsure  0.73  11.3 Pour: Pour one cone of rice, slowly, and let the class co
+unsure  0.52  unsure  0.47  11.3 The idea: "Cylinder: πr²h. Cone: one third of it. V = ⅓πr
+unsure  0.32  unsure  0.49  11.3 Near miss: Try the taller or wider second cone. It doesn'
+unsure  0.24  unsure  0.28  11.3 Worked examples: Example 8 together. "Volume needs h. The
+unsure  0.25  unsure  0.52  11.3 Questions: Questions in either language. Use the list bel
+unsure  0.38  unsure  0.41  11.3 Close: "You counted it with rice. Now you have a formula 
+unsure  0.29  unsure  0.49  11.4 Promise: Hold the ball over the full vessel. "When I push
+unsure  0.36  unsure  0.50  11.4 Spill: Push the ball in and measure the spilled water. "T
+unsure  0.36  unsure  0.31  11.4 The idea: "V = ⁴⁄₃πr³. Notice the cube: r × r × r. That's
+unsure  0.34  unsure  0.47  11.4 Near miss: A student writes ⁴⁄₃πr² and gets cm². Ask: "Ca
+unsure  0.39  unsure  0.33  11.4 Worked examples: Example 10 together, Example 12 on bench
+unsure  0.21  unsure  0.22  11.4 Archimedes' 1 : 2 : 3: Line up the cone, sphere and cylin
+unsure  0.28  unsure  0.29  11.4 Questions and close: Questions in either language. Close:

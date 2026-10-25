@@ -1,0 +1,107 @@
+board   P     get     P     hook    P     INPUT
+unsure  0.54  unsure  0.46  unsure  0.78  11.1 Promise: SAY:
+  ஒரு சுண்டல் பொட்டலத்துக்கு எவ்வளவு பேப்பர்? THINK: எந்த ரெ
+unsure  0.74  unsure  0.57  unsure  0.79  11.1 Name the part
+         /|
+  l     / | h
+ (சரிவு) /  | (நேராக, உள்ளே)
+       /___|
+         r  (ஆரம்)
+
+l² = h² + r²   (பித்தாகரஸ்) THINK: l பெருசா, h பெருசா? ஏன்?
+unsure  0.60  unsure  0.40  unsure  0.74  11.1 Open it: SAY:
+        ___
+      /  ⌒  \   ← வளைஞ்ச ஓரம் = 2πr
+     /       \
+    l         l
+     \       /
+       \ • /     ← முனை THINK: இந்த விசிறியை சின்ன சின்ன முக
+unsure  0.61  unsure  0.42  unsure  0.73  11.1 The formula: 
+/\/\/\/\/    உயரம் = l
+  நீளம் = πr
+
+சுண்டல் பொட்டலம்: r = 3, l = 10 → ≈ 94 cm²
+
+CSA = πrl
+TSA = πrl + πr² = πr(l + r) THINK: ஏன் நீளம் πr? 2πr இல்ல?
+unsure  0.70  unsure  0.44  unsure  0.65  11.1 The common mi
+சரி:   πrl = π × 6 × 10 = 60π THINK: h-ம் r-ம் மட்டும் தெரிஞ
+unsure  0.74  unsure  0.46  unsure  0.53  11.1 Book examples
+  CSA = 22/7 × 7 × 10 = 220 cm²
+
+Ex 2: h = 16, r = 12, π = 3.14
+  l = √(16² + 12²) = √400 = 20 cm
+  CSA = 3.14 × 12 × 20 = 753.6 cm²
+  TSA = 753.6 + 3.14 × 144 = 1205.76 cm² THINK: Example 2-ல 
+unsure  0.35  unsure  0.31  unsure  0.62  11.1 Questions: SA
+  _______________________ THINK: யோசிங்க: ஐஸ்க்ரீம் கோனுக்கு
+unsure  0.71  unsure  0.39  unsure  0.61  11.1 Close: SAY: அ
+  CSA = πrl    TSA = πr(l + r)
+  l² = h² + r²
+HW: Ex 11.1  Q1, Q3, Q6 THINK: r = 3, l = 5. CSA எவ்வளவு?
+unsure  0.34  unsure  0.36  unsure  0.71  11.2 Promise: SAY:
+  ○  ○  ○  ○ THINK: கை தூக்குங்க: 2-ன்னு நினைக்கறவங்க? 3? 4?
+unsure  0.41  unsure  0.29  unsure  0.44  11.2 Why 4: SAY: ப
+  │ (  ) │  உயரம் = 2r
+  └──────┘
+   அகலம் = 2r
+டப்பா சுவர் = 2πr × 2r = 4πr² THINK: ஒரு வட்டம் πr². அப்போ 4
+unsure  0.64  unsure  0.46  unsure  0.74  11.2 The formula: 
+Hemisphere CSA (சிரட்டை) = 2πr²
+Hemisphere TSA (+ மூடி)  = 2πr² + πr² = 3πr² THINK: ஒரு திடம
+unsure  0.60  unsure  0.46  unsure  0.69  11.2 The common mi
+  தப்பு: 3πr²   சரி: 2πr² THINK: சிரட்டையோட உள்ளேயும் வெளியே
+unsure  0.72  unsure  0.47  unsure  0.58  11.2 Book examples
+  4 × 22/7 × 7 × 7 = 616 cm²
+
+Ex 5: hemisphere, r = 21
+  CSA = 2 × 22/7 × 21 × 21 = 2772 cm²
+  TSA = 3 × 22/7 × 21 × 21 = 4158 cm² THINK: r = 21-க்கு ஏன்
+unsure  0.43  unsure  0.46  unsure  0.50  11.2 Questions: SA
+  _______________________ THINK: யோசிங்க: r ரெண்டு மடங்கானா,
+unsure  0.56  unsure  0.41  unsure  0.58  11.2 Close: SAY: ம
+  கோளம் 4πr²   அரைக்கோளம் 2πr² / 3πr²
+HW: Ex 11.2  Q2, Q5, Q9 THINK: r = 7 கோலிக்குண்டு. பரப்பு?
+unsure  0.49  unsure  0.49  yes  0.82  11.3 Promise: SAY: யோ
+ /  \     |  |
+/____\    |__|
+ அதே r, அதே h
+எத்தனை பொட்டலம் = 1 டம்ளர்? THINK: உங்க guess: 2? 3? 4?
+unsure  0.72  unsure  0.44  unsure  0.75  11.3 Think it thro
+1 பொட்டலம் = ⅓ டம்ளர் THINK: பொட்டலத்தை மேலே பாதி உயரத்துல வ
+unsure  0.69  unsure  0.43  unsure  0.60  11.3 The formula: 
+Cone      V = ⅓ πr²h      (≈ 94 cm³)
+           அதே r, அதே h மட்டும்! THINK: Cone volume-க்கு l வ
+unsure  0.59  unsure  0.32  unsure  0.51  11.3 The common mi
+சரி:  ⅓ π r² h THINK: h = 4, l = 5 கொடுத்தா, r என்ன?
+unsure  0.61  unsure  0.47  unsure  0.66  11.3 Book examples
+  r² = 28² − 21² = 343   (√ தேவையில்ல!)
+  V = ⅓ × 22/7 × 343 × 21 = 22 × 343 = 7546 cm³ THINK: r² மட
+unsure  0.55  unsure  0.57  unsure  0.53  11.3 Questions: SA
+  _______________________ THINK: யோசிங்க: ஒரு லிட்டர் எத்தனை
+unsure  0.61  unsure  0.44  unsure  0.53  11.3 Close: SAY: அ
+  Cone V = ⅓ πr²h
+  l கொடுத்தா → முதல்ல h அல்லது r
+HW: Ex 11.3  Q2, Q4, Q7 THINK: r = 3, h = 7. Volume?
+unsure  0.28  unsure  0.33  unsure  0.58  11.4 Promise: SAY:
+|~~~~~~~~|  ← விளிம்பு வரை தண்ணி
+|        |
+|________|
+வழியும் தண்ணி = ? THINK: வழியற தண்ணி எதுக்குச் சமம்?
+unsure  0.63  unsure  0.49  unsure  0.65  11.4 Spill: SAY: வ
+unsure  0.62  unsure  0.45  unsure  0.73  11.4 The formula: 
+Hemisphere  V = ⅔ πr³
+r → 2r  ⇒  V → 2³ = 8 மடங்கு THINK: r மூணு மடங்கானா, தண்ணி எ
+unsure  0.67  unsure  0.47  unsure  0.71  11.4 The common mi
+கனஅளவு: r³ → cm³  (உள்ளே) THINK: ஒரு பதில்ல cm² வந்தா, அது த
+unsure  0.56  unsure  0.35  unsure  0.55  11.4 Book examples
+  V = 2/3 × 22/7 × 343/8 ≈ 89.8 cm³ ≈ 0.0898 litre
+
+Ex 10: r = 11.2
+  V = 4/3 × 22/7 × 11.2³ ≈ 5887.32 cm³ THINK: 0.0898 லிட்டர்
+unsure  0.57  unsure  0.32  unsure  0.50  11.4 The 1 : 2 : 3
+ ⅔πr³ : ⁴⁄₃πr³ : 2πr³  =  1 : 2 : 3 THINK: டப்பாவுல பந்தைப் 
+unsure  0.65  unsure  0.41  unsure  0.52  11.4 Questions and
+  கோளம் V = ⁴⁄₃ πr³   அரைக்கோளம் V = ⅔ πr³
+  கூம்பு : பந்து : டப்பா = 1 : 2 : 3
+HW: Ex 11.4  Q1, Q4, Q8 THINK: r = 3. Volume?

@@ -1,0 +1,30 @@
+get     P     hook    P     INPUT
+unsure  0.58  yes     0.83  11.1 Promise: (பொட்டலத்தை உயர்த்திக் காட்டுங்கள்) இத
+unsure  0.70  unsure  0.78  11.1 Name the parts: இந்த shape-க்கு English-ல cone.
+unsure  0.45  unsure  0.70  11.1 Open it: இப்போ பொட்டலத்தை சரிவு வழியா வெட்டி வி
+unsure  0.37  unsure  0.42  11.1 The formula: பாருங்க, கிட்டத்தட்ட செவ்வகம் (rec
+unsure  0.52  unsure  0.73  11.1 The common mistake: ஒரு பையன் πrh-னு எழுதறான். 
+no      0.18  unsure  0.28  11.1 Book examples: Example 1 எல்லாரும் சேர்ந்து. Ex
+unsure  0.76  unsure  0.74  11.1 Questions: சந்தேகம் இருந்தா தமிழ்லயே கேளுங்க. த
+unsure  0.44  unsure  0.67  11.1 Close: அரை மணி நேரம் முன்னாடி பொட்டலத்தைப் பிரி
+unsure  0.35  unsure  0.62  11.2 Promise: (ஆரஞ்சைக் காட்டுங்கள்) ஒரு போட்டி. இந்
+unsure  0.27  unsure  0.52  11.2 Peel and check: ஒவ்வொரு பெஞ்சும்: ஆரஞ்சோட அகலத்
+unsure  0.41  unsure  0.42  11.2 The formula: ஒரு வட்டத்தோட பரப்பு πr². நாலு வட்
+unsure  0.43  unsure  0.67  11.2 The common mistake: சிரட்டைக்கு உள்ள பெயிண்ட் அ
+unsure  0.30  unsure  0.52  11.2 Book examples: Example 4 எல்லாரும் சேர்ந்து. Ex
+unsure  0.48  unsure  0.68  11.2 Questions: சந்தேகம் தமிழ்லயே கேளுங்க. கேட்டவங்க
+unsure  0.52  unsure  0.49  11.2 Close: முதல்ல கையால போட்டி போட்டீங்க. இப்போ for
+unsure  0.40  unsure  0.62  11.3 Promise: (கூம்பையும் குழாயையும் பக்கத்துல வைங்க
+unsure  0.75  yes     0.85  11.3 Pour: (மெதுவா கொட்டுங்க, வகுப்பு சத்தமா எண்ணட்ட
+unsure  0.38  unsure  0.41  11.3 The formula: குழாயோட volume உங்களுக்கு ஏற்கனவே 
+unsure  0.29  unsure  0.61  11.3 The common mistake: இப்போ உயரமான கூம்பை எடுங்க.
+unsure  0.22  unsure  0.24  11.3 Book examples: Example 8 சேர்ந்து. Volume-க்கு 
+unsure  0.56  unsure  0.73  11.3 Questions: சந்தேகம் தமிழ்லயே கேளுங்க. கேட்டவங்க
+unsure  0.42  unsure  0.38  11.3 Close: அரிசி வச்சு எண்ணினீங்க. இப்போ அந்த எண்ணற
+unsure  0.35  unsure  0.66  11.4 Promise: (நிரம்பிய மக்கு மேல பந்தைப் பிடிங்க) இ
+unsure  0.32  unsure  0.49  11.4 Spill: (அமுக்கி, வழிஞ்ச தண்ணியை அளங்க) வெளியே வ
+unsure  0.42  unsure  0.53  11.4 The formula: V = ⁴⁄₃ πr³. இந்த 3-ஐ கவனிங்க: r ×
+unsure  0.46  unsure  0.65  11.4 The common mistake: ஒருத்தன் ⁴⁄₃πr² போட்டு cm² 
+unsure  0.30  unsure  0.36  11.4 Book examples: Example 10 சேர்ந்து. Example 12 
+unsure  0.24  unsure  0.35  11.4 The 1 : 2 : 3 secret: கூம்பு, பந்து, குழாய், மூ
+unsure  0.44  unsure  0.52  11.4 Questions and close: சந்தேகம் கேளுங்க. இப்போ தண

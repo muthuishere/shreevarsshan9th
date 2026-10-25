@@ -1,0 +1,32 @@
+{
+ "subject": "maths",
+ "title": "Mathematics",
+ "tTitle": "கணிதம்",
+ "book": "Ganita Manjari Part II (NCERT, 2026-27)",
+ "chapters": [
+  {
+   "n": 11,
+   "title": "The World of Algorithms",
+   "tTitle": "வழிமுறைகளின் உலகம்",
+   "ready": false
+  },
+  {
+   "n": 12,
+   "title": "Quadrilaterals",
+   "tTitle": "நாற்கரங்கள்",
+   "ready": false
+  },
+  {
+   "n": 13,
+   "title": "Two Variables, One Line",
+   "tTitle": "இரு மாறிகள், ஒரு கோடு",
+   "ready": false
+  },
+  {
+   "n": 14,
+   "title": "Math of Space: Surface Area and Volume",
+   "tTitle": "இடத்தின் கணிதம்: புறப்பரப்பும் கனஅளவும்",
+   "ready": true
+  }
+ ]
+}
