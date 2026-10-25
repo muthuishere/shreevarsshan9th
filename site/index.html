@@ -4,247 +4,459 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shreevarsshan Class 9 Teaching Guide</title>
-<meta name="description" content="40-minute CBSE Class 9 lesson guides in classroom Tamil and English: what to say, what to write on the board, think questions and MCQs.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Tamil:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
-<style>:root{color-scheme:light}html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
-/* Layout: one teaching column; sticky bar = lesson picker, language, 40-minute clock; each step = what to speak, what to do, board */
+<meta name="description" content="40-minute CBSE Class 9 Maths lessons in classroom Tamil and English: what to say, what to write on the board, think questions and MCQs.">
+<meta name="theme-color" content="#23352E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arima:wght@500;700&family=Noto+Sans+Tamil:wght@400;500;700&family=Atkinson+Hyperlegible:wght@400;700&family=Kalam:wght@400;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: paper page with one material accent, the classroom blackboard. Home -> chapter -> lesson (plan / class / quiz). */
 :root{
-  --bg:#F3F6F5; --surface:#FFFFFF; --ink:#13201C; --muted:#56655F; --line:#D5DEDA;
-  --accent:#1F6F5C; --accent-soft:#E1EFEA; --ask:#B07800; --ask-soft:#FBF1DA; --warn:#B3412E; --warn-soft:#F8E4DF;
-  --display:"Young Serif",Georgia,serif;
-  --body:"Noto Sans Tamil","Atkinson Hyperlegible",system-ui,sans-serif;
+  color-scheme:light;
+  --paper:#F3F5F1; --card:#FFFFFF; --ink:#18221E; --muted:#5A6A63; --line:#D9E0DB;
+  --slate:#23352E; --slate-2:#2C4339; --chalk:#ECEFE4; --chalk-y:#F1CF66; --chalk-p:#F29A88; --chalk-b:#9CCFE6;
+  --accent:#2F6B57; --accent-ink:#FFFFFF; --accent-soft:#E2EEE8; --ok:#2E7D4F; --ok-soft:#DFF1E5; --bad:#B4432F; --bad-soft:#F8E3DD;
+  --tamil:"Noto Sans Tamil",system-ui,sans-serif;
+  --tamil-display:"Arima","Noto Sans Tamil",serif;
   --en:"Atkinson Hyperlegible",system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --hand:"Kalam","Noto Sans Tamil",cursive;
+  --mono:"JetBrains Mono","Noto Sans Tamil",ui-monospace,monospace;
+  --r:14px;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0F1614; --surface:#17211E; --ink:#E6EEEB; --muted:#9AABA4; --line:#2A3833;
-  --accent:#5CC2A6; --accent-soft:#183A31; --ask:#E9B949; --ask-soft:#3A2F14; --warn:#EE8A77; --warn-soft:#3D1F19; color-scheme:dark}}
+  color-scheme:dark; --paper:#111714; --card:#18211D; --ink:#E7EEEA; --muted:#9DAEA6; --line:#2A3832;
+  --slate:#1C2B25; --slate-2:#243730; --accent:#6CC3A4; --accent-ink:#0E1512; --accent-soft:#1B3A30; --ok:#6CCB8F; --ok-soft:#173826; --bad:#F09A86; --bad-soft:#3E1F18}}
 :root[data-theme="dark"]{
-  --bg:#0F1614; --surface:#17211E; --ink:#E6EEEB; --muted:#9AABA4; --line:#2A3833;
-  --accent:#5CC2A6; --accent-soft:#183A31; --ask:#E9B949; --ask-soft:#3A2F14; --warn:#EE8A77; --warn-soft:#3D1F19; color-scheme:dark}
+  color-scheme:dark; --paper:#111714; --card:#18211D; --ink:#E7EEEA; --muted:#9DAEA6; --line:#2A3832;
+  --slate:#1C2B25; --slate-2:#243730; --accent:#6CC3A4; --accent-ink:#0E1512; --accent-soft:#1B3A30; --ok:#6CCB8F; --ok-soft:#173826; --bad:#F09A86; --bad-soft:#3E1F18}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.75;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-.wrap{max-width:860px;margin:0 auto;padding-block:28px 64px;display:flex;flex-direction:column;gap:28px}
-[data-l="en"]{font-family:var(--en);line-height:1.6}
-h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.25}
-h2[data-l="ta"],h3 .ta{font-family:var(--body);font-weight:700}
-h1{font-size:clamp(30px,6vw,46px)}
-h2{font-size:clamp(22px,4vw,29px)}
-h3{font-size:20px}
-.eyebrow{font-family:var(--en);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
-header.top{display:flex;flex-direction:column;gap:12px}
-header.top p{margin:0;color:var(--muted);max-width:64ch}
-.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
-.w{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:0;display:flex;flex-direction:column}
-.w b{font-family:var(--en);font-size:15px}
-.w span{font-size:15px;color:var(--muted)}
-.w code{font-family:var(--mono);font-size:14px;color:var(--accent)}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--line);
-  display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.seg{display:flex;flex-wrap:wrap;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}
-.seg button{font:inherit;font-size:14px;line-height:1.4;border:0;background:transparent;color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
-.seg button:focus-visible,.clock button:focus-visible,summary:focus-visible{outline:2px solid var(--ask);outline-offset:2px}
-.clock{display:flex;align-items:center;gap:8px}
-.clock output{font-family:var(--mono);font-size:20px;font-variant-numeric:tabular-nums;min-width:5.2ch;text-align:right}
-.clock button{font-family:var(--en);font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer}
-.progress{height:4px;background:var(--line);border-radius:2px;overflow:hidden;flex-basis:100%}
-.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .5s linear}
-.lessonhead{display:flex;flex-direction:column;gap:12px}
-.promise{background:var(--accent-soft);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.promise .eyebrow{color:var(--accent)}
-.promise p{margin:0;font-size:19px}
-.kit{margin:0;padding-left:20px;color:var(--muted)}
-ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-.step{display:grid;grid-template-columns:76px 1fr;gap:16px;padding-block:18px;border-top:1px solid var(--line)}
-.step.now{background:linear-gradient(90deg,var(--accent-soft),transparent 70%);border-radius:8px}
-.time{font-family:var(--mono);font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}
-.time strong{display:block;font-size:20px;color:var(--accent)}
-.body{display:flex;flex-direction:column;gap:10px;min-width:0}
-.tag{font-family:var(--en);display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--accent)}
-.say{border-left:3px solid var(--accent);padding-left:12px;display:flex;flex-direction:column;gap:2px}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--tamil);font-size:17px;line-height:1.7;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--chalk-y);outline-offset:2px;border-radius:6px}
+.en{font-family:var(--en)}
+.wrap{max-width:900px;margin:0 auto;padding-block:20px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;font-family:var(--tamil-display);font-weight:700;line-height:1.25;text-wrap:balance}
+.kicker{font-family:var(--en);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:10px;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;min-width:0}
+.brand i{width:34px;height:34px;border-radius:9px;background:var(--slate);color:var(--chalk);display:grid;place-items:center;font-style:normal;font-family:var(--hand);font-size:20px;flex:none}
+.brand b{font-family:var(--tamil-display);font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumbs{display:flex;gap:6px;align-items:center;min-width:0;flex:1;overflow:hidden;font-family:var(--en);font-size:14px;color:var(--muted)}
+.crumbs a{color:inherit;text-decoration:none;white-space:nowrap}
+.crumbs a:hover{color:var(--ink)}
+.lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.lang button{border:0;background:none;padding:5px 12px;border-radius:999px;font-size:14px}
+.lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.show-en .t-ta{display:none}.show-ta .t-en{display:none}
+
+/* home */
+.hero{background:var(--slate);color:var(--chalk);border-radius:var(--r);padding:28px 24px;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px}
+.hero::after{content:"";position:absolute;inset:auto -40px -60px auto;width:260px;height:260px;border-radius:50%;border:2px dashed color-mix(in srgb,var(--chalk) 25%,transparent)}
+.hero h1{font-size:clamp(28px,6vw,42px);color:#fff}
+.hero p{margin:0;max-width:56ch;color:color-mix(in srgb,var(--chalk) 85%,transparent)}
+.hero .chalkline{font-family:var(--hand);font-size:22px;color:var(--chalk-y)}
+.hero .kicker{color:var(--chalk-b)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:22px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s;min-width:0}
+a.ch:hover{transform:translateY(-2px);border-color:var(--accent)}
+.ch .num{font-family:var(--hand);font-size:40px;line-height:1;color:var(--accent)}
+.ch h2{font-size:20px}
+.ch .meta{font-family:var(--en);font-size:13.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.ch.soon{opacity:.7}
+.pill{font-family:var(--en);font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.pill.wip{background:var(--line);color:var(--muted)}
+.how{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.how div{border-top:3px solid var(--accent);padding-top:10px}
+.how b{display:block;font-family:var(--tamil-display);font-size:16px}
+.how span{font-size:15px;color:var(--muted)}
+
+/* chapter */
+.chead{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.chead h1{font-size:clamp(26px,5vw,36px)}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 20px}
+.word{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14.5px}
+.word b{font-family:var(--en)}
+.lessons{display:flex;flex-direction:column;gap:12px}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start}
+.lesson .id{font-family:var(--hand);font-size:26px;color:var(--accent);grid-row:span 3;line-height:1.1;min-width:56px}
+.lesson h3{font-size:19px}
+.lesson p{margin:0;color:var(--muted);font-size:15.5px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px;text-decoration:none;color:var(--ink);font-family:var(--en);font-size:15px;font-weight:700}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{border-color:var(--accent)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* plan */
+.promise{background:var(--slate);color:var(--chalk);border-radius:var(--r);padding:18px 20px;margin:14px 0 6px}
+.promise .kicker{color:var(--chalk-y)}
+.promise p{margin:4px 0 0;font-family:var(--hand);font-size:21px;line-height:1.5}
+.timeline{list-style:none;margin:18px 0 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:27px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl{position:relative;padding-left:70px;padding-bottom:10px}
+.tl .min{position:absolute;left:0;top:2px;width:56px;height:34px;border-radius:9px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.tl details{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.tl summary{list-style:none;padding:10px 14px;display:flex;gap:10px;align-items:baseline;cursor:pointer}
+.tl summary::-webkit-details-marker{display:none}
+.tl summary .tag{font-family:var(--en);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);flex:none}
+.tl summary .peek{color:var(--muted);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.tl details[open] summary .peek{display:none}
+.tl .body{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px}
+.tl.mistake .min{border-color:var(--bad);color:var(--bad)}
+
+/* shared blocks */
 .say p{margin:0}
-.say p[data-l="ta"]{font-size:18px}
-.lab{font-family:var(--en);font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
-.do{margin:0;color:var(--muted)}
-.do b{color:var(--ink);font-family:var(--en)}
-.askbox{background:var(--ask-soft);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
-.askbox .lab{color:var(--ask)}
-.askbox p{margin:0}
-.nearmiss{background:var(--warn-soft);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
-.nearmiss .lab{color:var(--warn)}
-.nearmiss p{margin:0}
-.board{font-family:var(--mono);font-size:14.5px;line-height:1.55;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:pre;margin:0}
-section.qa{display:flex;flex-direction:column;gap:10px}
-details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
-summary{cursor:pointer;font-weight:700}
-details p{margin:8px 0 0}
-.how{color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:16px;font-family:var(--en)}
-.how ul{margin:6px 0 0;padding-left:20px}
-.mcq{display:flex;flex-direction:column;gap:12px}
-.q{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
-.qt{margin:0}
-.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px}
-.opts button{font:inherit;font-size:15px;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;border-radius:8px;cursor:pointer}
-.opts button:focus-visible{outline:2px solid var(--ask);outline-offset:2px}
-.opts button.ok{background:var(--accent-soft);border-color:var(--accent);font-weight:700}
-.opts button.bad{background:var(--warn-soft);border-color:var(--warn)}
-.why{border-left:3px solid var(--accent);padding-left:10px}
-.why p{margin:0}
-.hide-en [data-l="en"],.hide-ta [data-l="ta"]{display:none}
-@media (max-width:520px){.step{grid-template-columns:1fr;gap:6px}.time strong{display:inline;margin-right:8px}}
-@media (prefers-reduced-motion:reduce){.progress i{transition:none}}
-.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.pick select{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);max-width:100%}
-.pick label{font-family:var(--en);font-size:13px;color:var(--muted);font-weight:700}
-.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:20px}</style>
+.lab{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2px}
+.board{background:var(--slate);border-radius:12px;padding:14px 16px;color:var(--chalk);position:relative;overflow:hidden;box-shadow:inset 0 0 0 6px var(--slate-2)}
+.board .lab{color:var(--chalk-b)}
+.board pre{margin:0;font-family:var(--mono);font-size:15px;line-height:1.6;white-space:pre;overflow-x:auto;color:var(--chalk)}
+.think{background:color-mix(in srgb,var(--chalk-y) 22%,var(--card));border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.think .lab{color:color-mix(in srgb,var(--ink) 70%,var(--chalk-y))}
+.think p{margin:0;font-weight:500}
+.think .why{font-size:14px;color:var(--muted);margin-top:4px;font-weight:400}
+.mist{background:var(--bad-soft);border-radius:12px;padding:12px 14px}
+.mist .lab{color:var(--bad)}
+.mist p{margin:0}
+.wait{flex:none;width:54px;height:54px;border-radius:50%;border:0;background:var(--card);display:grid;place-items:center;position:relative;font-family:var(--mono);font-weight:700;font-size:18px}
+.wait svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.wait circle{fill:none;stroke-width:4}
+.wait .bg{stroke:var(--line)}
+.wait .fg{stroke:var(--accent);stroke-dasharray:151;stroke-dashoffset:0;transition:stroke-dashoffset 1s linear}
+.qa{margin-top:26px;display:flex;flex-direction:column;gap:8px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.qa summary{cursor:pointer;font-weight:500}
+.qa p{margin:8px 0 0;color:var(--muted)}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* class mode */
+.class{position:fixed;inset:0;z-index:50;background:var(--paper);display:flex;flex-direction:column}
+.class header{display:flex;align-items:center;gap:12px;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));border-bottom:1px solid var(--line)}
+.class header .t{flex:1;min-width:0;font-family:var(--en);font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dots{display:flex;gap:4px;padding:10px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.dots i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.dots i.done{background:var(--accent)}
+.dots i.cur{background:var(--chalk-y)}
+.stage{flex:1;overflow:auto;padding:18px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+.stage .in{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.stage .tag{font-family:var(--en);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-size:14px}
+.stage .say p{font-size:clamp(19px,2.6vw,25px);line-height:1.65}
+.stage .say p.t-en{font-family:var(--en)}
+.stage .board pre{font-size:clamp(15px,2.2vw,20px)}
+.stage .think p{font-size:clamp(18px,2.3vw,22px)}
+.class footer{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.clock{flex:1;text-align:center;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.clock b{font-size:22px;display:block;line-height:1.2}
+.clock span{font-size:12.5px;color:var(--muted)}
+.clock.over b{color:var(--bad)}
+.nav{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 18px;font-family:var(--en);font-weight:700;display:flex;align-items:center;gap:6px}
+.nav.pri{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.nav:disabled{opacity:.4;cursor:default}
+.icon{border:0;background:none;padding:6px;border-radius:8px;display:grid;place-items:center}
+.icon svg{width:22px;height:22px}
+
+/* quiz */
+.quiz .q{font-size:clamp(20px,2.8vw,27px);line-height:1.5;font-weight:500;margin:0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:620px){.opts{grid-template-columns:1fr}}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;text-align:left;display:flex;gap:12px;align-items:center;font-size:clamp(17px,2.2vw,21px)}
+.opt b{font-family:var(--hand);font-size:26px;width:34px;flex:none;color:var(--accent)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled{cursor:default}
+.explain{border-left:4px solid var(--ok);padding:4px 0 4px 14px}
+.explain p{margin:0}
+.score{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.done{text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center;padding-top:30px}
+.done .big{font-family:var(--hand);font-size:64px;color:var(--accent);line-height:1}
+
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:var(--r);padding:22px}
+@media (max-width:560px){.brand b{display:none}.lesson{grid-template-columns:1fr}.lesson .id{grid-row:auto}.timeline::before{left:21px}.tl{padding-left:56px}.tl .min{width:44px;font-size:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
-<body>
-<div class="wrap" id="app">
-  <header class="top">
-    <div class="pick">
-      <label for="subj">Subject</label><select id="subj"></select>
-      <label for="chap">Chapter</label><select id="chap"></select>
-    </div>
-    <span class="eyebrow" id="eb">CBSE Class 9</span>
-    <h1 data-l="ta" id="h1ta"></h1><h1 data-l="en" id="h1en"></h1>
-    <p data-l="ta">ஒரு பாடத்தைத் தேர்ந்தெடுங்கள். ஒவ்வொரு படியிலும்: பேச வேண்டியது (தமிழ் + English), board-ல் எழுத வேண்டியது, மாணவர்கள் யோசிக்க ஒரு கேள்வி. பொருட்கள் தேவையில்லை: chalk, board மட்டும்.</p>
-    <p data-l="en">Pick a lesson. Every step gives the exact words to speak (Tamil with English maths words), what to write on the board, and a question for students to think about. Only chalk and board needed.</p>
-    <div class="words" id="words" aria-label="Words for this chapter"></div>
-  </header>
-  <div class="bar">
-    <div class="seg" role="group" aria-label="Lesson" id="lessons"></div>
-    <div class="seg" role="group" aria-label="Language" id="langs">
-      <button data-v="ta" aria-pressed="true">தமிழ் + English</button>
-      <button data-v="both" aria-pressed="false">+ English notes</button>
-      <button data-v="en" aria-pressed="false">English only</button>
-    </div>
-    <div class="clock"><output id="clk" aria-live="off">40:00</output><button id="go">Start class</button><button id="rs">Reset</button></div>
-    <div class="progress" aria-hidden="true"><i id="pg"></i></div>
+<body class="show-ta">
+<div class="top"><div class="in">
+  <a class="brand" href="#/"><i>∑</i><b>வகுப்பு 9 கணிதம்</b></a>
+  <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-l="ta" aria-pressed="true">தமிழ்</button>
+    <button data-l="en" aria-pressed="false" class="en">EN</button>
   </div>
-  <main id="lesson" class="lessonhead"></main>
-  <section class="how">
-    <h3>How each class is built</h3>
-    <ul>
-      <li><b>Promise first.</b> In the first minute, tell them what they will be able to do by the bell.</li>
-      <li><b>Pictures from his street, drawn on the board.</b> Sundal cone, pambaram, laddu, coconut shell, a bucket of water. Students imagine them; no props needed.</li>
-      <li><b>One idea, said three times.</b> A picture, then real numbers, then the formula.</li>
-      <li><b>The wrong way first.</b> Show the mistake that looks right, so the right way sticks.</li>
-      <li><b>Ask, then count to 7 silently.</b> Don't answer your own question. Accept answers in Tamil.</li>
-      <li><b>English only where the exam needs it.</b> Formulas and key words in English; the explaining in Tamil.</li>
-    </ul>
-  </section>
-</div>
+</div></div>
+<main class="wrap" id="view" aria-live="polite"></main>
+<div class="class" id="overlay" hidden></div>
+
 <script>
+const ICON = {
+  play:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+  quiz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><circle cx="12" cy="17.5" r=".6" fill="currentColor"/></svg>',
+  close:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  plan:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg>'
+};
 const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let L = [], M = {}, cur = 0, lang = "ta", subj = "maths", chap = 11, subjects = [], index = null;
-try { lang = localStorage.getItem("lang2") || "ta"; } catch(e) {}
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const T = (ta, en) => `<span class="t-ta">${esc(ta)}</span><span class="t-en en">${esc(en)}</span>`;
+const P = (ta, en) => `<p class="t-ta">${esc(ta)}</p><p class="t-en en">${esc(en)}</p>`;
+const store = { get(k, d){ try { return localStorage.getItem(k) ?? d; } catch(e){ return d; } }, set(k, v){ try { localStorage.setItem(k, v); } catch(e){} } };
 
-const pair = (ta, en) => `<p data-l="ta">${esc(ta)}</p><p data-l="en">${esc(en)}</p>`;
+let lang = store.get("lang", "ta");
+function setLang(l){
+  lang = l; store.set("lang", l);
+  document.body.classList.toggle("show-ta", l === "ta"); document.body.classList.toggle("show-en", l === "en");
+  document.documentElement.lang = l === "ta" ? "ta" : "en";
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === l));
+}
+document.querySelector(".lang").addEventListener("click", e => { const b = e.target.closest("button"); if (b) setLang(b.dataset.l); });
+setLang(lang);
 
-function render(){
-  const l = L[cur];
-  $("#lessons").innerHTML = L.map((x, i) => `<button data-i="${i}" aria-pressed="${i === cur}">${esc(x.short)}</button>`).join("");
-  let t = 0;
-  const steps = l.steps.map((s, i) => {
-    const start = t; t += s.m;
-    const end = i === l.steps.length - 1 ? 40 : t;
-    let h = `<li class="step" data-from="${start}" data-to="${end}"><div class="time"><strong>${start}′</strong>${start}–${end} min</div><div class="body"><span class="tag">${esc(s.tag)}</span>`;
-    if (s.ta) h += `<div class="say"><span class="lab">Speak / பேசுங்கள்</span>${pair(s.ta, s.say)}</div>`;
-    if (s.tNear) h += `<div class="nearmiss"><span class="lab">The mistake that looks right</span>${pair(s.tNear, s.near)}</div>`;
-    if (s.board) h += `<pre class="board" aria-label="Board work">${esc(s.board)}</pre>`;
-    if (s.tAsk) h += `<div class="askbox"><span class="lab">Think question · யோசிக்க ஒரு கேள்வி (ask, then wait 7 seconds)</span>${pair(s.tAsk, s.ask)}<p class="do" data-l="ta">பதில் சரியோ தப்போ, அடுத்த கேள்வி: "ஏன்?" காரணம் சொன்னா தான் பதில் முழுசு.</p><p class="do" data-l="en">Right or wrong, follow up with "Why?" An answer counts only with a reason.</p></div>`;
-    if (s.do) h += `<p class="do">${s.do}</p>`;
-    return h + `</div></li>`;
-  }).join("");
-  const qa = l.qa.map(q => `<details><summary><span data-l="ta">${esc(q[0])}</span> <span data-l="en">${esc(q[1])}</span></summary>${pair(q[2], q[3])}</details>`).join("");
-  $("#lesson").innerHTML = `
-    <span class="eyebrow">Lesson ${esc(l.id)} · 40 minutes</span>
-    <h2 data-l="ta">${esc(l.tTitle)}</h2><h2 data-l="en">${esc(l.title)}</h2>
-    <div class="promise"><span class="eyebrow">Minute 1: say this promise</span>${pair(l.tPromise, l.promise)}</div>
-    <ol class="steps">${steps}</ol>
-    <section class="qa"><h3>மாணவர்கள் கேட்பவை · What students ask</h3>${qa}</section>
-    <section class="mcq"><h3>${(M[l.id]||[]).length} MCQs · பாடம் முடிந்ததும் சோதனை</h3><p class="do" data-l="ta">ஒவ்வொரு கேள்வியும் board-ல எழுதுங்க. 30 வினாடி கொடுங்க, கை தூக்கி பதில் சொல்லட்டும், அப்புறம் "ஏன்?" கேளுங்க. தப்பான options எல்லாம் மாணவர்கள் வழக்கமா செய்யற தப்புகள்.</p><p class="do" data-l="en">Write each question on the board. Give 30 seconds, take a show of hands, then ask "Why?". Every wrong option is a mistake students really make.</p>${(M[l.id]||[]).map((q,i)=>`<div class="q" data-a="${q[3]}"><p class="qt"><b>${i+1}.</b> <span data-l="ta">${esc(q[0])}</span> <span data-l="en">${esc(q[1])}</span></p><div class="opts">${q[2].map((o,j)=>`<button type="button" data-j="${j}">${"ABCD"[j]}. ${esc(o)}</button>`).join("")}</div><div class="why" hidden>${pair(q[4],q[5])}</div></div>`).join("")}</section>`;
-  applyLang(); tick();
+const cache = {};
+async function getJSON(u){ if (cache[u]) return cache[u]; const r = await fetch(u); if (!r.ok) throw new Error(r.status); return cache[u] = await r.json(); }
+const chFile = (s, n) => `data/${s}/ch${String(n).padStart(2, "0")}.json`;
+function lessonMins(l){ return l.steps.reduce((a, s) => a + (s.m || 0), 0); }
+function startTimes(l){ let t = 0; return l.steps.map((s, i) => { const a = t; t += s.m; return [a, i === l.steps.length - 1 ? 40 : t]; }); }
+
+/* ---------- views ---------- */
+async function home(){
+  const subj = "maths";
+  const idx = await getJSON(`data/${subj}/index.json`);
+  const counts = await Promise.all(idx.chapters.map(c => c.ready ? getJSON(chFile(subj, c.n)).then(d => d.lessons).catch(() => null) : null));
+  crumbs([]);
+  $("#view").innerHTML = `
+    <section class="hero">
+      <span class="kicker">CBSE Class 9 · NCERT ${esc(idx.book || "")}</span>
+      <h1>${T("40 நிமிட வகுப்பு, chalk-ம் board-ம் போதும்", "A 40-minute class with just chalk and a board")}</h1>
+      <p>${T("ஒவ்வொரு பாடத்துக்கும்: என்ன பேசணும், board-ல என்ன எழுதணும், மாணவர் யோசிக்க ஒரு கேள்வி, கடைசியில MCQ. தமிழ்ல பேசுங்க, formula English-ல.", "Every lesson gives what to say, what to write on the board, a question for students to think about, and MCQs at the end. Speak in Tamil; formulas in English.")}</p>
+      <span class="chalkline">${T("இன்று எந்த அத்தியாயம்?", "Which chapter today?")}</span>
+    </section>
+    <div class="grid">${idx.chapters.map((c, i) => {
+      const ls = counts[i];
+      const inner = `<span class="num">${c.n}</span><h2>${T(c.tTitle, c.title)}</h2>
+        <div class="meta">${ls ? `<span>${ls.length} ${lang === "en" ? "lessons" : "பாடங்கள்"}</span><span>${ls.reduce((a, l) => a + (l.mcq || []).length, 0)} MCQs</span>` : `<span class="pill wip">${lang === "en" ? "Being written" : "எழுதப்படுகிறது"}</span>`}</div>`;
+      return ls ? `<a class="ch" href="#/${subj}/${c.n}">${inner}</a>` : `<div class="ch soon" aria-disabled="true">${inner}</div>`;
+    }).join("")}</div>
+    <section class="how" aria-label="How the lessons work">
+      <div><b>${T("முதல் நிமிஷம்: வாக்குறுதி", "Minute 1: a promise")}</b><span>${T("Bell அடிக்கறதுக்குள்ள என்ன செய்ய முடியும்னு சொல்லுங்க.", "Say what they can do by the bell.")}</span></div>
+      <div><b>${T("நம்பர், அப்புறம் formula", "Numbers, then the formula")}</b><span>${T("உண்மை நம்பர்ல ஆரம்பிச்சு, எழுத்துக்கு போங்க.", "Start with real numbers, then letters.")}</span></div>
+      <div><b>${T("கேளுங்க, 7 வினாடி காத்திருங்க", "Ask, then wait 7 seconds")}</b><span>${T("பதில் வந்ததும்: \"ஏன்?\"", "After any answer: \"Why?\"")}</span></div>
+      <div><b>${T("தப்பான வழி முதல்ல", "The wrong way first")}</b><span>${T("சரியா தெரியற தப்பைக் காட்டுங்க.", "Show the mistake that looks right.")}</span></div>
+    </section>`;
 }
-function applyLang(){
-  document.body.classList.toggle("hide-en", lang === "ta");
-  document.body.classList.toggle("hide-ta", lang === "en");
-  document.querySelectorAll("#langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === lang));
+
+async function chapter(subj, n){
+  const idx = await getJSON(`data/${subj}/index.json`);
+  const c = idx.chapters.find(x => x.n === n);
+  if (!c || !c.ready) return notFound();
+  const d = await getJSON(chFile(subj, n));
+  crumbs([[`#/${subj}/${n}`, `${n}. ${lang === "en" ? c.title : c.tTitle}`]]);
+  $("#view").innerHTML = `
+    <div class="chead"><span class="kicker">Chapter ${n} · ${d.lessons.length} ${lang === "en" ? "lessons × 40 min" : "பாடங்கள் × 40 நிமிடம்"}</span>
+    <h1>${T(c.tTitle, c.title)}</h1></div>
+    <div class="words">${(d.words || []).map(w => `<span class="word"><b>${esc(w[0])}</b> · ${esc(w[1])}</span>`).join("")}</div>
+    <div class="lessons">${d.lessons.map(l => `
+      <article class="lesson">
+        <span class="id">${esc(l.id)}</span>
+        <h3>${T(l.tTitle, l.title)}</h3>
+        <p>${T(l.tPromise, l.promise)}</p>
+        <div class="acts">
+          <a class="btn pri" href="#/${subj}/${n}/${encodeURIComponent(l.id)}/class">${ICON.play}${lang === "en" ? "Start class" : "வகுப்பைத் தொடங்கு"}</a>
+          <a class="btn" href="#/${subj}/${n}/${encodeURIComponent(l.id)}">${ICON.plan}${lang === "en" ? "Read the plan" : "திட்டம் படி"}</a>
+          <a class="btn" href="#/${subj}/${n}/${encodeURIComponent(l.id)}/quiz">${ICON.quiz}${(l.mcq || []).length} MCQs</a>
+        </div>
+      </article>`).join("")}</div>`;
 }
-$("#lessons").addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  cur = +b.dataset.i; reset(); render();
-  setHash();
+
+function blocks(s){
+  let h = "";
+  if (s.tNear) h += `<div class="mist"><span class="lab">${lang === "en" ? "The mistake that looks right" : "சரியா தெரியற தப்பு"}</span>${P(s.tNear, s.near)}</div>`;
+  else if (s.ta) h += `<div class="say"><span class="lab">${lang === "en" ? "Say" : "பேசுங்கள்"}</span>${P(s.ta, s.say)}</div>`;
+  if (s.board) h += `<div class="board"><span class="lab">Board · கரும்பலகை</span><pre>${esc(s.board)}</pre></div>`;
+  if (s.tAsk) h += `<div class="think"><button class="wait" type="button" aria-label="Start 7 second wait"><svg viewBox="0 0 54 54"><circle class="bg" cx="27" cy="27" r="24"/><circle class="fg" cx="27" cy="27" r="24"/></svg><span>7</span></button><div><span class="lab">${lang === "en" ? "Think question: ask, then wait" : "யோசிக்க ஒரு கேள்வி: கேளுங்க, காத்திருங்க"}</span>${P(s.tAsk, s.ask)}<p class="why">${T("பதில் சரியோ தப்போ, அடுத்தது: \"ஏன்?\"", "Right or wrong, next ask: \"Why?\"")}</p></div></div>`;
+  if (s.do) h += `<p class="muted" style="margin:0;font-size:15px">${s.do}</p>`;
+  return h;
+}
+
+async function plan(subj, n, id){
+  const { c, d, l } = await lessonData(subj, n, id); if (!l) return notFound();
+  crumbs([[`#/${subj}/${n}`, `${n}. ${lang === "en" ? c.title : c.tTitle}`], [location.hash, l.id]]);
+  const times = startTimes(l);
+  $("#view").innerHTML = `
+    <div class="chead"><span class="kicker">Lesson ${esc(l.id)} · 40 min · ${l.steps.length} steps</span><h1>${T(l.tTitle, l.title)}</h1></div>
+    <div class="acts">
+      <a class="btn pri" href="#/${subj}/${n}/${encodeURIComponent(l.id)}/class">${ICON.play}${lang === "en" ? "Start class" : "வகுப்பைத் தொடங்கு"}</a>
+      <a class="btn" href="#/${subj}/${n}/${encodeURIComponent(l.id)}/quiz">${ICON.quiz}${(l.mcq || []).length} MCQs</a>
+    </div>
+    <div class="promise"><span class="kicker">${lang === "en" ? "Minute 1: say this promise" : "முதல் நிமிஷம்: இந்த வாக்குறுதி"}</span>${P(l.tPromise, l.promise)}</div>
+    <ol class="timeline">${l.steps.map((s, i) => `
+      <li class="tl${s.tNear ? " mistake" : ""}"><span class="min">${times[i][0]}′</span>
+        <details${i === 0 ? " open" : ""}><summary><span class="tag">${esc(s.tag)}</span><span class="peek">${esc(lang === "en" ? (s.say || s.near) : (s.ta || s.tNear))}</span></summary>
+        <div class="body">${blocks(s)}</div></details></li>`).join("")}</ol>
+    <div class="sec-h"><h2>${T("மாணவர்கள் கேட்பவை", "What students ask")}</h2></div>
+    <div class="qa">${(l.qa || []).map(q => `<details><summary>${T(q[0], q[1])}</summary>${P(q[2], q[3])}</details>`).join("")}</div>`;
+}
+
+async function lessonData(subj, n, id){
+  const idx = await getJSON(`data/${subj}/index.json`);
+  const c = idx.chapters.find(x => x.n === n);
+  if (!c || !c.ready) return {};
+  const d = await getJSON(chFile(subj, n));
+  return { c, d, l: d.lessons.find(x => x.id === id) };
+}
+
+/* ---------- class mode ---------- */
+let cls = null;
+async function classMode(subj, n, id){
+  const { l } = await lessonData(subj, n, id); if (!l) return notFound();
+  await plan(subj, n, id);
+  const saved = +store.get(`step:${n}:${id}`, 0);
+  cls = { subj, n, l, i: Math.min(saved, l.steps.length - 1), t0: Date.now() - +store.get(`el:${n}:${id}`, 0) * 1000, times: startTimes(l), wake: null };
+  $("#overlay").hidden = false; document.body.style.overflow = "hidden";
+  try { cls.wake = await navigator.wakeLock?.request("screen"); } catch(e) {}
+  drawClass();
+  cls.tick = setInterval(tickClass, 1000);
+}
+function drawClass(){
+  const { l, i, times } = cls, s = l.steps[i], last = i === l.steps.length - 1;
+  $("#overlay").innerHTML = `
+    <header><button class="icon" data-act="close" aria-label="Close class mode">${ICON.close}</button>
+      <span class="t">${esc(l.id)} · ${esc(lang === "en" ? l.title : l.tTitle)}</span>
+      <span class="score">${i + 1}/${l.steps.length}</span></header>
+    <div class="dots">${l.steps.map((_, j) => `<i class="${j < i ? "done" : j === i ? "cur" : ""}"></i>`).join("")}</div>
+    <div class="stage"><div class="in">
+      <span class="tag">${times[i][0]}–${times[i][1]} min · ${esc(s.tag)}</span>
+      ${i === 0 ? `<div class="promise" style="margin:0"><span class="kicker">${lang === "en" ? "Promise" : "வாக்குறுதி"}</span>${P(l.tPromise, l.promise)}</div>` : ""}
+      ${blocks(s)}
+      ${last ? `<a class="btn pri" style="align-self:flex-start" href="#/${cls.subj}/${cls.n}/${encodeURIComponent(l.id)}/quiz">${ICON.quiz}${lang === "en" ? "Now the MCQs" : "இப்போ MCQ"}</a>` : ""}
+    </div></div>
+    <footer>
+      <button class="nav" data-act="prev" ${i === 0 ? "disabled" : ""}>‹ <span class="t-ta">முன்</span><span class="t-en">Back</span></button>
+      <div class="clock" id="clk"><b>--:--</b><span></span></div>
+      <button class="nav pri" data-act="next" ${last ? "disabled" : ""}><span class="t-ta">அடுத்து</span><span class="t-en">Next</span> ›</button>
+    </footer>`;
+  $("#overlay .stage").scrollTop = 0;
+  store.set(`step:${cls.n}:${l.id}`, i);
+  tickClass();
+}
+function tickClass(){
+  if (!cls) return;
+  const el = (Date.now() - cls.t0) / 1000, [a, b] = cls.times[cls.i];
+  store.set(`el:${cls.n}:${cls.l.id}`, Math.floor(el));
+  const left = Math.max(0, 2400 - el), stepLeft = b * 60 - el;
+  const f = s => `${String(Math.floor(Math.abs(s) / 60)).padStart(2, "0")}:${String(Math.floor(Math.abs(s) % 60)).padStart(2, "0")}`;
+  const c = $("#clk"); if (!c) return;
+  c.classList.toggle("over", stepLeft < 0);
+  c.querySelector("b").textContent = f(left);
+  c.querySelector("span").textContent = stepLeft >= 0 ? (lang === "en" ? `this step: ${f(stepLeft)} left` : `இந்த படி: ${f(stepLeft)} மீதி`) : (lang === "en" ? `${f(stepLeft)} over: move on` : `${f(stepLeft)} அதிகம்: அடுத்தது`);
+}
+function closeClass(){
+  if (!cls) return; clearInterval(cls.tick); try { cls.wake?.release(); } catch(e) {}
+  const back = `#/${cls.subj}/${cls.n}/${encodeURIComponent(cls.l.id)}`; cls = null;
+  $("#overlay").hidden = true; $("#overlay").innerHTML = ""; document.body.style.overflow = "";
+  if (location.hash.endsWith("/class")) location.hash = back;
+}
+$("#overlay").addEventListener("click", e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  if (b.dataset.act === "close") return closeClass();
+  if (cls) { cls.i += b.dataset.act === "next" ? 1 : -1; cls.i = Math.max(0, Math.min(cls.l.steps.length - 1, cls.i)); drawClass(); }
+  if (qz) quizAct(b.dataset.act, b);
 });
-$("#langs").addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  lang = b.dataset.v; try { localStorage.setItem("lang2", lang); } catch(e) {}
-  applyLang();
+document.addEventListener("keydown", e => {
+  if ($("#overlay").hidden) return;
+  if (e.key === "Escape") { cls ? closeClass() : closeQuiz(); }
+  if (cls && (e.key === "ArrowRight" || e.key === " ")) { e.preventDefault(); if (cls.i < cls.l.steps.length - 1) { cls.i++; drawClass(); } }
+  if (cls && e.key === "ArrowLeft" && cls.i > 0) { cls.i--; drawClass(); }
+});
+let sx = null;
+$("#overlay").addEventListener("touchstart", e => { sx = e.touches[0].clientX; }, { passive: true });
+$("#overlay").addEventListener("touchend", e => {
+  if (!cls || sx === null) return; const dx = e.changedTouches[0].clientX - sx; sx = null;
+  if (Math.abs(dx) < 70) return;
+  if (dx < 0 && cls.i < cls.l.steps.length - 1) cls.i++; else if (dx > 0 && cls.i > 0) cls.i--; else return;
+  drawClass();
 });
 
-let elapsed = 0, timer = null, last = 0;
-function tick(){
-  const left = Math.max(0, 2400 - elapsed);
-  $("#clk").textContent = String(Math.floor(left / 60)).padStart(2, "0") + ":" + String(Math.floor(left % 60)).padStart(2, "0");
-  $("#pg").style.width = (elapsed / 2400 * 100) + "%";
-  const min = elapsed / 60;
-  document.querySelectorAll(".step").forEach(s => s.classList.toggle("now", (timer || elapsed > 0) && min >= +s.dataset.from && min < +s.dataset.to));
-  if (left === 0 && timer) { clearInterval(timer); timer = null; $("#go").textContent = "Start class"; }
-}
-$("#go").addEventListener("click", () => {
-  if (timer) { clearInterval(timer); timer = null; $("#go").textContent = "Resume"; return; }
-  last = Date.now();
-  timer = setInterval(() => { const n = Date.now(); elapsed += (n - last) / 1000; last = n; tick(); }, 500);
-  $("#go").textContent = "Pause";
-});
-function reset(){ if (timer) clearInterval(timer); timer = null; elapsed = 0; $("#go").textContent = "Start class"; tick(); }
-$("#rs").addEventListener("click", reset);
-$("#lesson").addEventListener("click", e => {
-  const b = e.target.closest(".opts button"); if (!b) return;
-  const q = b.closest(".q"), a = +q.dataset.a;
-  q.querySelectorAll(".opts button").forEach(x => { const j = +x.dataset.j; x.classList.toggle("ok", j === a); x.classList.toggle("bad", x === b && j !== a); });
-  q.querySelector(".why").hidden = false;
+/* 7-second wait ring */
+document.addEventListener("click", e => {
+  const w = e.target.closest(".wait"); if (!w || w.dataset.run) return;
+  w.dataset.run = 1; let n = 7; const fg = w.querySelector(".fg"), sp = w.querySelector("span");
+  fg.style.strokeDashoffset = 0; requestAnimationFrame(() => { fg.style.strokeDashoffset = 151; });
+  fg.style.transition = "stroke-dashoffset 7s linear";
+  const t = setInterval(() => { n--; sp.textContent = n > 0 ? n : "✓"; if (n <= 0) { clearInterval(t); setTimeout(() => { delete w.dataset.run; fg.style.transition = "none"; fg.style.strokeDashoffset = 0; sp.textContent = "7"; }, 2500); } }, 1000);
 });
 
-function setHash(){ try { history.replaceState(null, "", "#" + subj + "-" + chap + (L[cur] ? "-" + L[cur].id.replace(".", "_") : "")); } catch(e) {} }
-async function getJSON(u){ const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
-function head(c){
-  const ch = index.chapters.find(x => x.n === chap);
-  $("#eb").textContent = "CBSE Class 9 · NCERT Ganita Manjari · " + index.title + " · Chapter " + chap;
-  $("#h1ta").textContent = ch.tTitle; $("#h1en").textContent = ch.title;
-  $("#words").innerHTML = c && c.words ? c.words.map(w => `<div class="w"><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div>`).join("") : "";
+/* ---------- quiz ---------- */
+let qz = null;
+async function quiz(subj, n, id){
+  const { l } = await lessonData(subj, n, id); if (!l) return notFound();
+  if (cls) { clearInterval(cls.tick); cls = null; }
+  await plan(subj, n, id);
+  qz = { subj, n, l, i: 0, right: 0, answered: false };
+  $("#overlay").hidden = false; document.body.style.overflow = "hidden";
+  drawQuiz();
 }
-async function loadChapter(n, lessonId){
-  chap = n; reset();
-  $("#chap").value = String(n);
-  const ch = index.chapters.find(x => x.n === n);
-  if (!ch.ready) { L = []; head(null); $("#lessons").innerHTML = ""; $("#lesson").innerHTML = `<div class="empty"><p data-l="ta">இந்த அத்தியாயம் தயாராகிக் கொண்டிருக்கிறது.</p><p data-l="en">This chapter's lessons are being written.</p></div>`; applyLang(); setHash(); return; }
+function drawQuiz(){
+  const { l, i } = qz, M = l.mcq || [];
+  if (i >= M.length) {
+    $("#overlay").innerHTML = `<header><button class="icon" data-act="close" aria-label="Close quiz">${ICON.close}</button><span class="t">${esc(l.id)} · MCQ</span></header>
+      <div class="stage"><div class="in done"><span class="big">${qz.right}/${M.length}</span>
+      <h2>${T("வகுப்பு முதல் முயற்சியிலேயே சரியா சொன்னவை", "Answered right on the first try")}</h2>
+      <p class="muted">${T("தப்பான கேள்விகளை நாளைக்கு முதல்ல மறுபடி கேளுங்க.", "Ask the missed ones again first thing tomorrow.")}</p>
+      <div class="acts"><button class="btn pri" data-act="again">${lang === "en" ? "Again" : "மீண்டும்"}</button><button class="btn" data-act="close">${lang === "en" ? "Done" : "முடிந்தது"}</button></div></div></div>`;
+    return;
+  }
+  const q = M[i];
+  $("#overlay").innerHTML = `
+    <header><button class="icon" data-act="close" aria-label="Close quiz">${ICON.close}</button><span class="t">${esc(l.id)} · MCQ</span><span class="score">${i + 1}/${M.length} · ✓ ${qz.right}</span></header>
+    <div class="dots">${M.map((_, j) => `<i class="${j < i ? "done" : j === i ? "cur" : ""}"></i>`).join("")}</div>
+    <div class="stage quiz"><div class="in">
+      <p class="q">${T(q[0], q[1])}</p>
+      <div class="opts">${q[2].map((o, j) => `<button class="opt" data-act="pick" data-j="${j}"><b>${"ABCD"[j]}</b><span>${esc(o)}</span></button>`).join("")}</div>
+      <div class="explain" hidden>${P(q[4], q[5])}</div>
+    </div></div>
+    <footer><span class="score" style="flex:1">${T("கை தூக்கச் சொல்லுங்க, அப்புறம் tap பண்ணுங்க", "Take a show of hands, then tap")}</span>
+      <button class="nav pri" data-act="qnext" disabled><span class="t-ta">அடுத்து</span><span class="t-en">Next</span> ›</button></footer>`;
+  qz.answered = false;
+}
+function quizAct(act, b){
+  if (act === "close") return closeQuiz();
+  if (act === "again") { qz.i = 0; qz.right = 0; return drawQuiz(); }
+  if (act === "qnext") { qz.i++; return drawQuiz(); }
+  if (act === "pick" && !qz.answered) {
+    const a = qz.l.mcq[qz.i][3], j = +b.dataset.j; qz.answered = true; if (j === a) qz.right++;
+    document.querySelectorAll(".opt").forEach(o => { const k = +o.dataset.j; o.disabled = true; if (k === a) o.classList.add("ok"); else if (k === j) o.classList.add("bad"); });
+    $(".explain").hidden = false; $("[data-act=qnext]").disabled = false; $("[data-act=qnext]").focus();
+  }
+}
+function closeQuiz(){
+  if (!qz) return; const back = `#/${qz.subj}/${qz.n}/${encodeURIComponent(qz.l.id)}`; qz = null;
+  $("#overlay").hidden = true; $("#overlay").innerHTML = ""; document.body.style.overflow = "";
+  location.hash = back;
+}
+
+/* ---------- routing ---------- */
+function crumbs(list){ $("#crumbs").innerHTML = list.map(([h, t]) => `<span>›</span><a href="${h}">${esc(t)}</a>`).join(""); }
+function notFound(){ crumbs([]); $("#view").innerHTML = `<div class="empty">${P("இந்தப் பக்கம் கிடைக்கவில்லை.", "That page isn't available.")}<p><a class="btn" href="#/">${lang === "en" ? "Back to chapters" : "அத்தியாயங்களுக்கு"}</a></p></div>`; }
+async function route(){
+  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  const old = h.match(/^([a-z]+)-(\d+)/); // links from the first version: #maths-14
+  const [subj, n, id, mode] = old ? [old[1], old[2]] : h.split("/");
+  if (!/\/(class|quiz)$/.test(location.hash)) { if (cls) { clearInterval(cls.tick); cls = null; } if (qz) qz = null; $("#overlay").hidden = true; document.body.style.overflow = ""; }
   try {
-    const c = await getJSON(`data/${subj}/ch${String(n).padStart(2,"0")}.json`);
-    L = c.lessons; M = {}; L.forEach(l => M[l.id] = l.mcq || []);
-    cur = Math.max(0, L.findIndex(l => l.id === lessonId)); head(c); render(); setHash();
-  } catch(e) { $("#lesson").innerHTML = `<div class="empty"><p>Couldn't load this chapter. Check the connection and reload.</p></div>`; }
+    if (!subj) await home();
+    else if (!id) await chapter(subj, +n);
+    else if (mode === "class") await classMode(subj, +n, id);
+    else if (mode === "quiz") await quiz(subj, +n, id);
+    else await plan(subj, +n, id);
+    if (!mode) window.scrollTo(0, 0);
+  } catch(e) { $("#view").innerHTML = `<div class="empty">${P("ஏற்ற முடியவில்லை. இணையத்தைப் பார்த்து மீண்டும் முயலுங்கள்.", "Couldn't load. Check the connection and reload.")}</div>`; }
 }
-$("#chap").addEventListener("change", e => loadChapter(+e.target.value));
-(async () => {
-  try {
-    subjects = await getJSON("data/subjects.json");
-    $("#subj").innerHTML = subjects.map(x => `<option value="${x.id}">${esc(x.tTitle)} · ${esc(x.title)}</option>`).join("");
-    const m = (location.hash.slice(1) || "").match(/^([a-z]+)-(\d+)(?:-(.+))?$/);
-    if (m && subjects.some(x => x.id === m[1])) subj = m[1];
-    $("#subj").value = subj;
-    index = await getJSON(`data/${subj}/index.json`);
-    $("#chap").innerHTML = index.chapters.map(c => `<option value="${c.n}">${c.n}. ${esc(c.tTitle)} · ${esc(c.title)}</option>`).join("");
-    const first = index.chapters.find(c => c.ready) || index.chapters[0];
-    await loadChapter(m ? +m[2] : first.n, m && m[3] ? m[3].replace("_", ".") : undefined);
-  } catch(e) { $("#lesson").innerHTML = `<div class="empty"><p>Couldn't load the course list. Reload the page.</p></div>`; }
-})();
-$("#subj").addEventListener("change", e => { subj = e.target.value; location.hash = subj + "-1"; location.reload(); });
-
+window.addEventListener("hashchange", route);
+document.querySelector(".lang").addEventListener("click", () => { if (cls) drawClass(); else if (qz) drawQuiz(); else route(); });
+route();
 </script>
 </body>
 </html>
